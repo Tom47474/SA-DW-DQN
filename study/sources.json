@@ -1,0 +1,276 @@
+{
+  "AIBA": {
+    "repo": "HopeAI83/AIBA",
+    "sha": "45bf5e35d9dddb89ed572c8ba5d72f56c6cc4bcd",
+    "homepage": "https://github.com/HopeAI83/AIBA/tree/45bf5e35d9dddb89ed572c8ba5d72f56c6cc4bcd",
+    "zip": "AIBA.zip",
+    "sha256": "fb491ae0da1004f3ddfc5e6e74c1ad36e1035ef86407ffe482dc2e5a094bd85f",
+    "size": 5171627,
+    "license": [
+      "AIBA-45bf5e35d9dddb89ed572c8ba5d72f56c6cc4bcd/LICENSE"
+    ],
+    "count": 12
+  },
+  "AdaChain": {
+    "repo": "chenyuanwu/AdaChain",
+    "sha": "c14d2e3f5561d5b084ee3788af8a826a5b9168b6",
+    "homepage": "https://github.com/chenyuanwu/AdaChain/tree/c14d2e3f5561d5b084ee3788af8a826a5b9168b6",
+    "zip": "AdaChain.zip",
+    "sha256": "8cb2290a2cde5ceacfd7f83f7d8dadda8a12d910ef05102a387e21554c4478d9",
+    "size": 1448467,
+    "license": [],
+    "count": 138
+  },
+  "BTR": {
+    "repo": "VIPTankz/BTR",
+    "sha": "093ca77f08540d646f12fd942ee5fda763e0fd8a",
+    "homepage": "https://github.com/VIPTankz/BTR/tree/093ca77f08540d646f12fd942ee5fda763e0fd8a",
+    "zip": "BTR.zip",
+    "sha256": "704e67871c26237bc2dfd5134e4863207626375f59cfd69adbf58d5967c1cced",
+    "size": 140997748,
+    "license": [
+      "BTR-main/LICENSE"
+    ],
+    "count": 17
+  },
+  "CG-CLR": {
+    "repo": "DohyunBu/CG-CLR",
+    "sha": "68415806a326f78f43864b6932dd41d702cb0389",
+    "homepage": "https://github.com/DohyunBu/CG-CLR/tree/68415806a326f78f43864b6932dd41d702cb0389",
+    "zip": "CG-CLR.zip",
+    "sha256": "5a6729d7c06cb6921a28b44f70fcc1b7dd505a2c4845d1b197c4ff7458fa4997",
+    "size": 1857445,
+    "license": [
+      "CG-CLR-HEAD/LICENSE"
+    ],
+    "count": 14
+  },
+  "FreqMoE-main": {
+    "repo": "sunbus100/FreqMoE-main",
+    "sha": "b34e93703159a22fdc9f97f0be4fa32b5600a3bf",
+    "homepage": "https://github.com/sunbus100/FreqMoE-main/tree/b34e93703159a22fdc9f97f0be4fa32b5600a3bf",
+    "zip": "FreqMoE-main.zip",
+    "sha256": "cd1e8540977d8f4db6b23bf0109220ee8abb67aa7ca752460a9094ed7812bd3f",
+    "size": 2259905,
+    "license": [],
+    "count": 45
+  },
+  "GRANDE": {
+    "repo": "s-marton/GRANDE",
+    "sha": "db79c86060f06c15f46c3bfb9207dc30c3cb91ae",
+    "homepage": "https://github.com/s-marton/GRANDE/tree/db79c86060f06c15f46c3bfb9207dc30c3cb91ae",
+    "zip": "GRANDE.zip",
+    "sha256": "02e50b9fdb432fc6c6f5cb42f81f5faf5c2a3590425c106e32797085208ed386",
+    "size": 2329067,
+    "license": [
+      "GRANDE-HEAD/LICENSE"
+    ],
+    "count": 39
+  },
+  "LearningChain": {
+    "repo": "JiShuWang/LearningChain",
+    "sha": "5086d6a5635bd3d3e05de73b7ab3cfc9a69a020d",
+    "homepage": "https://github.com/JiShuWang/LearningChain/tree/5086d6a5635bd3d3e05de73b7ab3cfc9a69a020d",
+    "zip": "LearningChain.zip",
+    "sha256": "f83b0e02b19f8fe280cf0b9c789bf09c7293030540fccb2985b4337993c3ee55",
+    "size": 1462449,
+    "license": [
+      "LearningChain/TransactionArrivalRatePrediction/LICENSE"
+    ],
+    "count": 38
+  },
+  "MINTO": {
+    "repo": "AhmedMagdyHendawy/MINTO",
+    "sha": "f67b8120a2b85090706e62b32c2e7018c77f76c7",
+    "homepage": "https://github.com/AhmedMagdyHendawy/MINTO/tree/f67b8120a2b85090706e62b32c2e7018c77f76c7",
+    "zip": "MINTO.zip",
+    "sha256": "a1155297a02ab5f05701b871049b94e94f0a7f948359c5b9228929652e180e45",
+    "size": 3358694,
+    "license": [
+      "MINTO-HEAD/LICENSE",
+      "MINTO-HEAD/online_rl_continuous/LICENSE"
+    ],
+    "count": 189
+  },
+  "MRQ": {
+    "repo": "facebookresearch/MRQ",
+    "sha": "073adcd6b30f84694c241e00bd684db50242a215",
+    "homepage": "https://github.com/facebookresearch/MRQ/tree/073adcd6b30f84694c241e00bd684db50242a215",
+    "zip": "MRQ.zip",
+    "sha256": "d4ffd6fe729d6de0e465dc06c0c939cde74f6d1c8447d2846f5d83ab3d5a935f",
+    "size": 474440,
+    "license": [
+      "MRQ-HEAD/LICENSE"
+    ],
+    "count": 18
+  },
+  "MeDQN": {
+    "repo": "qlan3/MeDQN",
+    "sha": "c9c42602651e203c1fc173b87504deaa6ca8cb73",
+    "homepage": "https://github.com/qlan3/MeDQN/tree/c9c42602651e203c1fc173b87504deaa6ca8cb73",
+    "zip": "MeDQN.zip",
+    "sha256": "af89807dc7012ad510e35cc51714098241cf689035c2b4d274e546081890ee26",
+    "size": 323654,
+    "license": [
+      "MeDQN-HEAD/LICENSE"
+    ],
+    "count": 38
+  },
+  "SA-DW-DQN": {
+    "repo": "Tom47474/SA-DW-DQN",
+    "sha": "56016991f2263261fc28558cfbde512dcd66c969",
+    "homepage": "https://github.com/Tom47474/SA-DW-DQN/tree/56016991f2263261fc28558cfbde512dcd66c969",
+    "zip": "SA-DW-DQN.zip",
+    "sha256": "ca29eaca404a085a70260efdc57897feae7b8dd34bacd26117af2087fca637d1",
+    "size": 47008,
+    "license": [],
+    "count": 27
+  },
+  "TALENT": {
+    "repo": "LAMDA-Tabular/TALENT",
+    "sha": "b6285a7da98ffac0585d69d8098d0521d9d8586a",
+    "homepage": "https://github.com/LAMDA-Tabular/TALENT/tree/b6285a7da98ffac0585d69d8098d0521d9d8586a",
+    "zip": "TALENT.zip",
+    "sha256": "aba074dc920e8041f57fc591e5576ae4fdcf20c74ce0754e22399953b02f8583",
+    "size": 106963856,
+    "license": [
+      "TALENT-main/LICENSE"
+    ],
+    "count": 865
+  },
+  "Time-Series-Library": {
+    "repo": "thuml/Time-Series-Library",
+    "sha": "4e938a1767106324dd753b2a44832bf870a0252e",
+    "homepage": "https://github.com/thuml/Time-Series-Library/tree/4e938a1767106324dd753b2a44832bf870a0252e",
+    "zip": "Time-Series-Library.zip",
+    "sha256": "1ac1ad873096f4efcaaf48e46eda1ddfe2e5f6baa85a14bf8979325e49c49bab",
+    "size": 1866118,
+    "license": [
+      "Time-Series-Library/LICENSE"
+    ],
+    "count": 408
+  },
+  "TimeKAN": {
+    "repo": "huangst21/TimeKAN",
+    "sha": "3a7c366a9e8547fd8840c5d27f25ee3e30615e33",
+    "homepage": "https://github.com/huangst21/TimeKAN/tree/3a7c366a9e8547fd8840c5d27f25ee3e30615e33",
+    "zip": "TimeKAN.zip",
+    "sha256": "107951c2c06e12d5c0b4f7809966e5cbf1eb0836c0fe9d808a1157be2f57e59f",
+    "size": 919206,
+    "license": [
+      "TimeKAN/LICENSE"
+    ],
+    "count": 61
+  },
+  "WPMixer": {
+    "repo": "Secure-and-Intelligent-Systems-Lab/WPMixer",
+    "sha": "74104c9dddd54d279eb8323f48934b4fd75fcae7",
+    "homepage": "https://github.com/Secure-and-Intelligent-Systems-Lab/WPMixer/tree/74104c9dddd54d279eb8323f48934b4fd75fcae7",
+    "zip": "WPMixer.zip",
+    "sha256": "e9fe253fbc6d01fc82d6b4d7ed6a95f4693c781dec43e5639e9b70751c6b635d",
+    "size": 1239346,
+    "license": [
+      "WPMixer/LICENSE",
+      "WPMixer/pytorch_wavelets/LICENSE"
+    ],
+    "count": 98
+  },
+  "dreamerv3": {
+    "repo": "danijar/dreamerv3",
+    "sha": "e01491fad6434b2245a3b8ca201dd7faedcc458c",
+    "homepage": "https://github.com/danijar/dreamerv3/tree/e01491fad6434b2245a3b8ca201dd7faedcc458c",
+    "zip": "dreamerv3.zip",
+    "sha256": "253b89e153cce5bbbb6e78158b0774f05cea140dc5bf28ff6572f2021557b75f",
+    "size": 6342050,
+    "license": [
+      "dreamerv3-HEAD/LICENSE"
+    ],
+    "count": 105
+  },
+  "purejaxql": {
+    "repo": "mttga/purejaxql",
+    "sha": "47af6d7b35c89ddfe633aaf7341bdb8964cb7cce",
+    "homepage": "https://github.com/mttga/purejaxql/tree/47af6d7b35c89ddfe633aaf7341bdb8964cb7cce",
+    "zip": "purejaxql.zip",
+    "sha256": "62d907c99f48c17993759f88f4cf64a19965c5df40cdb7e64d9351de7f657ccf",
+    "size": 1427015,
+    "license": [
+      "purejaxql-HEAD/LICENSE"
+    ],
+    "count": 66
+  },
+  "pytabkit": {
+    "repo": "dholzmueller/pytabkit",
+    "sha": "d232eecd47b127b29da0378423cb475b88fb0e80",
+    "homepage": "https://github.com/dholzmueller/pytabkit/tree/d232eecd47b127b29da0378423cb475b88fb0e80",
+    "zip": "pytabkit.zip",
+    "sha256": "484bb9e5db5c0d80e6c6ad3d8509397c5a6159ec77dc2c0fef8dce3e87a46341",
+    "size": 851545,
+    "license": [
+      "pytabkit/LICENSE.txt"
+    ],
+    "count": 197
+  },
+  "rtdl-num-embeddings": {
+    "repo": "yandex-research/rtdl-num-embeddings",
+    "sha": "a8fc25025c83f2321c63ff127a3bcef83bb1bfb5",
+    "homepage": "https://github.com/yandex-research/rtdl-num-embeddings/tree/a8fc25025c83f2321c63ff127a3bcef83bb1bfb5",
+    "zip": "rtdl-num-embeddings.zip",
+    "sha256": "3e3b2dd2eb463200799407fba1437d245a024fbe2631a84ddc613dbee1d862a8",
+    "size": 28383949,
+    "license": [
+      "rtdl-num-embeddings-HEAD/LICENSE",
+      "rtdl-num-embeddings-HEAD/package/LICENSE"
+    ],
+    "count": 41115
+  },
+  "tabm": {
+    "repo": "yandex-research/tabm",
+    "sha": "b53fd7cf2d9be2d66b918ca6cf66e0365e4ce11c",
+    "homepage": "https://github.com/yandex-research/tabm/tree/b53fd7cf2d9be2d66b918ca6cf66e0365e4ce11c",
+    "zip": "tabm.zip",
+    "sha256": "6bd0dc31815b17ba8cb60f6649260ec7d8ef431bdc17e7b811f5a42f0a3abc34",
+    "size": 49168418,
+    "license": [
+      "tabm-HEAD/LICENSE"
+    ],
+    "count": 84936
+  },
+  "tabular-dl-tabr": {
+    "repo": "yandex-research/tabular-dl-tabr",
+    "sha": "17baa9082506f8e7a0f8d11bb1e08212926a1507",
+    "homepage": "https://github.com/yandex-research/tabular-dl-tabr/tree/17baa9082506f8e7a0f8d11bb1e08212926a1507",
+    "zip": "tabular-dl-tabr.zip",
+    "sha256": "3aac2f249b4d0510d8a6474e88eb8d08e65f854b416b555286df7e030b6235d0",
+    "size": 63002019,
+    "license": [
+      "tabular-dl-tabr-main/LICENSE"
+    ],
+    "count": 114377
+  },
+  "xPatch": {
+    "repo": "stitsyuk/xPatch",
+    "sha": "d12eecaa11409109582f5e2ffdebcc2cffd47b3e",
+    "homepage": "https://github.com/stitsyuk/xPatch/tree/d12eecaa11409109582f5e2ffdebcc2cffd47b3e",
+    "zip": "xPatch.zip",
+    "sha256": "e54f0b2fe21c79afbf235e4b3b691e47828e216c0f10ffd60a363b9a3ee795ad",
+    "size": 3584214,
+    "license": [
+      "xPatch/LICENSE",
+      "xPatch/ablation/Autoformer-main/LICENSE"
+    ],
+    "count": 288
+  },
+  "xRFM": {
+    "repo": "dmbeaglehole/xRFM",
+    "sha": "0cea9ba107c0a26dc1376a4c61c0d0bfa3e0ee1e",
+    "homepage": "https://github.com/dmbeaglehole/xRFM/tree/0cea9ba107c0a26dc1376a4c61c0d0bfa3e0ee1e",
+    "zip": "xRFM.zip",
+    "sha256": "b538b4cb6a57b36bdae0d4e29a3f873663e70f3aa4de61d03f8864dab2e1e4f4",
+    "size": 89028,
+    "license": [
+      "xRFM/LICENSE"
+    ],
+    "count": 43
+  }
+}

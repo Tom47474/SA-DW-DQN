@@ -1,0 +1,296 @@
+{
+  "source": "https://github.com/JiShuWang/LearningChain/blob/5086d6a5635bd3d3e05de73b7ab3cfc9a69a020d/BlockchainPerformancePrediction/data/HFBTP.csv",
+  "data_sha256": "f70fad156d595310913b7a4a219bd60fddfcd2f26106f16295d114e4aa49f899",
+  "training_counts": {
+    "3": 6201,
+    "5": 6162,
+    "7": 6201,
+    "9": 0
+  },
+  "inputs": [
+    "Actual Transaction Arrival Rate",
+    "Block Size",
+    "Orderers"
+  ],
+  "zscore_mean": [
+    105.10066795949615,
+    404.327731092437,
+    5.0
+  ],
+  "zscore_std": [
+    56.27547480395351,
+    229.26345746425775,
+    1.6347075908440094
+  ],
+  "columns": [
+    "rate",
+    "block",
+    "orderers",
+    "rate^2",
+    "rate block",
+    "rate orderers",
+    "block^2",
+    "block orderers",
+    "orderers^2"
+  ],
+  "protocol": "Each model fits each metric separately, in original units. All sizes and actual rates for 3, 5, 7 orderers are included. No tuning or label from 9 orderers. Predictions are raw and not clipped.",
+  "versions": {
+    "python": "3.12.16",
+    "numpy": "2.5.5",
+    "sklearn": "1.10.0",
+    "xgboost": "3.4.1"
+  },
+  "seed": 42,
+  "threads": 1,
+  "model_settings": {
+    "LR": {
+      "class": "LinearRegression",
+      "parameters": {
+        "copy_X": true,
+        "fit_intercept": true,
+        "n_jobs": 1,
+        "positive": false,
+        "tol": 1e-06
+      }
+    },
+    "BayesianRidge": {
+      "class": "BayesianRidge",
+      "parameters": {
+        "alpha_1": 1e-06,
+        "alpha_2": 1e-06,
+        "alpha_init": null,
+        "compute_score": false,
+        "copy_X": true,
+        "fit_intercept": true,
+        "lambda_1": 1e-06,
+        "lambda_2": 1e-06,
+        "lambda_init": null,
+        "max_iter": 300,
+        "tol": 0.001,
+        "verbose": false
+      }
+    },
+    "Bagging": {
+      "class": "BaggingRegressor",
+      "parameters": {
+        "bootstrap": true,
+        "bootstrap_features": false,
+        "estimator": null,
+        "max_features": 1.0,
+        "max_samples": null,
+        "n_estimators": 32,
+        "n_jobs": 1,
+        "oob_score": false,
+        "random_state": 42,
+        "verbose": 0,
+        "warm_start": false
+      }
+    },
+    "DT": {
+      "class": "DecisionTreeRegressor",
+      "parameters": {
+        "categorical_features": null,
+        "ccp_alpha": 0.0,
+        "criterion": "squared_error",
+        "max_depth": null,
+        "max_features": null,
+        "max_leaf_nodes": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 1,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "random_state": 42,
+        "splitter": "best"
+      }
+    },
+    "RF": {
+      "class": "RandomForestRegressor",
+      "parameters": {
+        "bootstrap": true,
+        "categorical_features": null,
+        "ccp_alpha": 0.0,
+        "criterion": "squared_error",
+        "max_depth": null,
+        "max_features": 1.0,
+        "max_leaf_nodes": null,
+        "max_samples": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 1,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "n_estimators": 64,
+        "n_jobs": 1,
+        "oob_score": false,
+        "random_state": 42,
+        "verbose": 0,
+        "warm_start": false
+      }
+    },
+    "GBR": {
+      "class": "GradientBoostingRegressor",
+      "parameters": {
+        "alpha": 0.9,
+        "ccp_alpha": 0.0,
+        "criterion": "deprecated",
+        "init": null,
+        "learning_rate": 0.08,
+        "loss": "squared_error",
+        "max_depth": 3,
+        "max_features": null,
+        "max_leaf_nodes": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 1,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "n_estimators": 120,
+        "n_iter_no_change": null,
+        "random_state": 42,
+        "subsample": 1.0,
+        "tol": 0.0001,
+        "validation_fraction": 0.1,
+        "verbose": 0,
+        "warm_start": false
+      }
+    },
+    "XGB": {
+      "class": "XGBRegressor",
+      "parameters": {
+        "objective": "reg:squarederror",
+        "base_score": null,
+        "booster": null,
+        "callbacks": null,
+        "colsample_bylevel": null,
+        "colsample_bynode": null,
+        "colsample_bytree": null,
+        "device": null,
+        "early_stopping_rounds": null,
+        "enable_categorical": true,
+        "eval_metric": null,
+        "feature_types": null,
+        "feature_weights": null,
+        "gamma": null,
+        "grow_policy": null,
+        "importance_type": null,
+        "interaction_constraints": null,
+        "learning_rate": 0.08,
+        "max_bin": null,
+        "max_cat_threshold": null,
+        "max_cat_to_onehot": null,
+        "max_delta_step": null,
+        "max_depth": 6,
+        "max_leaves": null,
+        "min_child_weight": null,
+        "missing": NaN,
+        "monotone_constraints": null,
+        "multi_strategy": null,
+        "n_estimators": 120,
+        "n_jobs": 1,
+        "num_parallel_tree": null,
+        "random_state": 42,
+        "reg_alpha": null,
+        "reg_lambda": null,
+        "sampling_method": null,
+        "scale_pos_weight": null,
+        "subsample": null,
+        "tree_method": "hist",
+        "validate_parameters": null,
+        "verbosity": null
+      }
+    }
+  },
+  "axes": [
+    [
+      3,
+      5,
+      7,
+      9
+    ],
+    [
+      10,
+      15,
+      20,
+      25,
+      30,
+      35,
+      40,
+      45,
+      50,
+      55,
+      60,
+      65,
+      70,
+      75,
+      80,
+      85,
+      90,
+      95,
+      100,
+      105,
+      110,
+      115,
+      120,
+      125,
+      130,
+      135,
+      140,
+      145,
+      150,
+      155,
+      160,
+      165,
+      170,
+      175,
+      180,
+      185,
+      190,
+      195,
+      200
+    ],
+    [
+      10,
+      20,
+      30,
+      40,
+      50,
+      60,
+      70,
+      80,
+      90,
+      100,
+      110,
+      120,
+      130,
+      140,
+      150,
+      160,
+      170,
+      180,
+      190,
+      200
+    ],
+    [
+      "LR",
+      "BayesianRidge",
+      "Bagging",
+      "DT",
+      "RF",
+      "GBR",
+      "XGB"
+    ],
+    [
+      "Avg Latency (s)",
+      "Throughput (TPS)"
+    ]
+  ],
+  "shape": [
+    4,
+    39,
+    20,
+    7,
+    2
+  ],
+  "dtype": "float64",
+  "output_sha256": "73e3f53a579715a219bed40d0820bc6be781bc2ae1580ad32bff57929fe51632"
+}

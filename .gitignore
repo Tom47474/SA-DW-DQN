@@ -30,3 +30,7 @@ transfer/
 *.zip
 *.pdf
 verification.txt
+
+study/upstream/
+study/archives/
+study/runlog/
