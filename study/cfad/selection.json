@@ -1,0 +1,26 @@
+{
+  "Reserve": {
+    "config": "phase_l1_ridge",
+    "weights": {
+      "17": "c93a1db4095f173e8f6998126a8a64c11a7f1b5daeb1e194624213613fe27b6b",
+      "29": "5ae6c517cecc53ea8a8ad463570c04a412467d6ae517cba159efa6a2abba8304",
+      "43": "1c75ec6944b931d97d43c8423b9806c1778e4a84f30967a4b311a62d26606800"
+    }
+  },
+  "BTCUSDT": {
+    "config": "log_robust",
+    "weights": {
+      "17": "e0a7e529fdd4efd532585bf6ab018418534d64a993ce0962fb91355b902b1040",
+      "29": "1629cb9a534164325fd62d1cb86214685294ecca8bba2a41d75d9ac887845e31",
+      "43": "95b0605284f8abebd6fa3f424afb8106c6d6c8cf9bb2c5fadb7322efa026acb6"
+    }
+  },
+  "NASA": {
+    "config": "log_mix",
+    "weights": {
+      "17": "a356c05e48e5a9ea26f91e29bd25e60b673b66559e7485a134ccf3e4b29991ae",
+      "29": "449c2b91374cde11d4956578ae4362c215f99998ac9b310461a9d88a62330005",
+      "43": "6529bc293f8eb0ba2dae097285d584d47c5c465034ef414abb757346207534ed"
+    }
+  }
+}

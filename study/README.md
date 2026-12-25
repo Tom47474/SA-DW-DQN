@@ -1,6 +1,6 @@
 # 第三、四章实验记录
 
-[第三章六步预测汇总](summary.csv) · [第四章主回放](replay/中文主表.csv) · [跨场景汇总](replay/totals.csv) · [方法与原始论文](rows.json) · [BibTeX](references.bib)
+[第三章表 3-2](cfad/table_3_2.csv) · [CFAD 代码与复核](cfad/README.md) · [历史预测汇总](summary.csv) · [第四章主回放](replay/中文主表.csv) · [跨场景汇总](replay/totals.csv) · [方法与原始论文](rows.json) · [BibTeX](references.bib)
 
 ## 数据覆盖范围
 
@@ -12,7 +12,9 @@
 
 [方法索引](rows.json)中的回归和强化学习候选方案尚无统一评测结果。候选清单、固定档位和组件消融均不计入新增实测算法数。这里未收录早期小论文全部原始训练工程。
 
-## 第三章 · 表 3-4
+## 第三章 · 六步预测历史归档
+
+当前表 3-2 使用 [cfad](cfad/README.md) 的多尺度门控模型。以下内容记录早期线性输出头与九个基线，保留用于核对原始历史结果。
 
 在仓库根目录使用 Python 3.12 与 NumPy 执行以下命令，仅核对文件并重新汇总指标。该过程不加载模型、不训练、不执行推断。
 

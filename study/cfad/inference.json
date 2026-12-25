@@ -1,0 +1,29 @@
+{
+  "Reserve": {
+    "config": "phase_l1_ridge",
+    "model": {
+      "space": "linear",
+      "local": false,
+      "period": 24,
+      "direct": true
+    }
+  },
+  "BTCUSDT": {
+    "config": "log_robust",
+    "model": {
+      "space": "log",
+      "local": true,
+      "period": 0,
+      "direct": false
+    }
+  },
+  "NASA": {
+    "config": "log_mix",
+    "model": {
+      "space": "log",
+      "local": false,
+      "period": 0,
+      "direct": false
+    }
+  }
+}
