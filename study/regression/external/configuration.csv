@@ -1,0 +1,13 @@
+dataset,target,seed,chosen,candidates
+BPD3,latency,17,14_local_16_0.1,87
+BPD3,latency,29,14_local_16_0.1,87
+BPD3,latency,43,14_local_16_0.1,87
+BPD3,throughput,17,9_local_16_0.03,87
+BPD3,throughput,29,9_local_16_0.03,87
+BPD3,throughput,43,9_local_16_0.03,87
+BPD4,latency,17,16_relative_local,87
+BPD4,latency,29,16_relative_local,87
+BPD4,latency,43,16_relative_local,87
+BPD4,throughput,17,14_local_16_0.03,87
+BPD4,throughput,29,14_local_16_0.03,87
+BPD4,throughput,43,14_local_16_0.03,87
