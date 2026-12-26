@@ -1,5 +1,7 @@
 # SA-DW-DQN
 
+[以太坊主网公开交易池实验](study/mempool/README.md)收录 2025 年 3 月的[五分钟到达率](study/inputs/Mempool_5min.csv)、[表 3-2](study/cfad/table_3_2.csv)及[表 3-8 和表 4-10](study/mempool/transfer.csv)。当前三组负载为 Reserve、BTCUSDT 和 Mempool。早期 HTTP 日志及其结果仅作历史存档。
+
 用于 Hyperledger Fabric 区块大小调优的场景感知动态权重强化学习实现。代码根据历史负载预测下一窗口的性能，用相邻档位约束下的滚动规划估计长期收益，再通过双网络学习价值修正量。每次决策可保持区块大小，或向上、向下调整 10 笔。区块大小范围为 10 至 200 笔。
 
 本项目基于公开测量数据做离线回放。无需部署 Fabric，回放不模拟跨窗口排队、共识细节和重配置时间。

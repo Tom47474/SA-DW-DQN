@@ -44,7 +44,7 @@ for ds in series:
             group[k+'_sd'] = np.std(vals,ddof=1)
         rows.append(group)
 for sub, ext in [('metrics','json'),('outputs','npz'),('weights','pt')]:
-    assert {p.stem for p in (base/sub).glob('ts_*.'+ext)} == expected
+    assert {p.stem for p in (base/sub).glob('ts_*.'+ext) if '_Mempool_' not in p.stem} == expected
 with (base/'summary.csv').open('w',newline='',encoding='utf8') as f:
     writer = csv.DictWriter(f,fieldnames=rows[0],lineterminator='\n')
     writer.writeheader()

@@ -15,12 +15,12 @@
       "43": "95b0605284f8abebd6fa3f424afb8106c6d6c8cf9bb2c5fadb7322efa026acb6"
     }
   },
-  "NASA": {
-    "config": "log_mix",
+  "Mempool": {
+    "config": "log_mix_full",
     "weights": {
-      "17": "a356c05e48e5a9ea26f91e29bd25e60b673b66559e7485a134ccf3e4b29991ae",
-      "29": "449c2b91374cde11d4956578ae4362c215f99998ac9b310461a9d88a62330005",
-      "43": "6529bc293f8eb0ba2dae097285d584d47c5c465034ef414abb757346207534ed"
+      "17": "0edcb8b79bd488ae90fccf214732403b9202104892ee6b345c190b0bce453063",
+      "29": "2544bf79d8e4b8f2dee2c51a4cdfa115029c230f4e9804b1caf2c4dcbb88174f",
+      "43": "183df9c4720f4714880dc15842f01f2f015a3d2742094539d8897154481a49a8"
     }
   }
 }

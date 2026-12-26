@@ -9,7 +9,7 @@ import numpy as np
 
 BASE = Path(__file__).resolve().parent
 STUDY = BASE.parent
-SERIES = ["Reserve", "BTCUSDT", "NASA"]
+SERIES = ["Reserve", "BTCUSDT", "Mempool"]
 MEASURES = ("mae", "rmse", "h1_mae", "h1_rmse", "h6_mae", "h6_rmse")
 
 

@@ -1,7 +1,7 @@
 """Descriptive breakdown using only past records to mark idle windows."""
 
 import argparse
-import csv
+import json
 from pathlib import Path
 
 import numpy as np
@@ -10,8 +10,8 @@ from audit import BASE, STUDY, write
 
 
 def segments(root):
-    with (root / "summary.csv").open() as f:
-        models = [r["model"] for r in csv.DictReader(f) if r["dataset"] == "NASA"]
+    # Historical NASA analysis uses the archived model order.
+    models = [r["name"] for r in json.loads((STUDY / "rows.json").read_text())[:9]] + ["CFAD"]
     x = np.loadtxt(
         STUDY / "inputs" / "NASA_5min.csv", delimiter=",", skiprows=1, usecols=4
     )

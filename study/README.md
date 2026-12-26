@@ -1,5 +1,7 @@
 # 第三、四章实验记录
 
+[以太坊主网公开交易池实验](mempool/README.md)收录 2025 年 3 月的[五分钟到达率](inputs/Mempool_5min.csv)、[表 3-2](cfad/table_3_2.csv)及[表 3-8 和表 4-10](mempool/transfer.csv)。当前三组负载为 Reserve、BTCUSDT 和 Mempool。早期 HTTP 日志及其结果仅作历史存档。
+
 [第三章表 3-2](cfad/table_3_2.csv) · [CFAD 代码与复核](cfad/README.md) · [表 3-4 与协同预测复核](regression/README.md) · [历史预测汇总](summary.csv) · [第四章主回放](replay/中文主表.csv) · [跨场景汇总](replay/totals.csv) · [方法与原始论文](rows.json) · [BibTeX](references.bib)
 
 ## 数据覆盖范围

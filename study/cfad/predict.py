@@ -50,7 +50,7 @@ def predict(dataset, history, seed=17, root=BASE):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("dataset", choices=["Reserve", "BTCUSDT", "NASA"])
+    parser.add_argument("dataset", choices=["Reserve", "BTCUSDT", "Mempool"])
     parser.add_argument("history", nargs=48, type=float)
     parser.add_argument("--seed", type=int, choices=[17, 29, 43], default=17)
     args = parser.parse_args()

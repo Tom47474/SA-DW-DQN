@@ -17,13 +17,13 @@
       "direct": false
     }
   },
-  "NASA": {
-    "config": "log_mix",
+  "Mempool": {
+    "config": "log_mix_full",
     "model": {
       "space": "log",
-      "local": false,
+      "local": true,
       "period": 0,
-      "direct": false
+      "direct": true
     }
   }
 }

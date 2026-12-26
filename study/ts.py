@@ -59,6 +59,8 @@ if __name__=='__main__':
  if '--check' in sys.argv:
   m=build();out(m,t.randn(16,L,1)).mean().backward();m.eval();print(out(m,t.randn(1,L,1)).shape)
  else:
+  datasets=sys.argv[2:] or ['Reserve','BTCUSDT','NASA']  # Default preserves the historical launch.sh sweep.
+  if N=='CFAD' and 'Mempool' in datasets:raise SystemExit('Use study/cfad/train.py for the thesis CFAD model.')
   for seed in SEEDS:
-   for ds in ['Reserve','BTCUSDT','NASA']:
+   for ds in datasets:
     if not (ROOT/'metrics'/f'ts_{N}_{ds}_{seed}.json').exists():run(ds,seed)

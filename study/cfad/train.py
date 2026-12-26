@@ -13,7 +13,7 @@ from model import CFAD
 
 BASE = Path(__file__).resolve().parent
 SEEDS = (17, 29, 43)
-DATA = ("Reserve", "BTCUSDT", "NASA")
+DATA = ("Reserve", "BTCUSDT", "Mempool")
 CONFIGS = {
     "global": ("linear", False, 0.0),
     "local": ("linear", True, 0.0),
