@@ -1,5 +1,7 @@
 # SA-DW-DQN
 
+[第四章分离测量点实验与第三章补充消融](study/control/README.md) · [基线论文与代码](study/control/baselines.csv) · [表 4-5(a)](study/control/archive/table_4_5_a.csv) · [表 4-5(b)](study/control/archive/table_4_5_b.csv) · [Fabric 实链验证脚本与独立预估](study/fabric/README.md)
+
 [以太坊主网公开交易池实验](study/mempool/README.md)收录 2025 年 3 月的[五分钟到达率](study/inputs/Mempool_5min.csv)、[表 3-2](study/cfad/table_3_2.csv)及[表 3-8 和表 4-10](study/mempool/transfer.csv)。当前三组负载为 Reserve、BTCUSDT 和 Mempool。早期 HTTP 日志及其结果仅作历史存档。
 
 用于 Hyperledger Fabric 区块大小调优的场景感知动态权重强化学习实现。代码根据历史负载预测下一窗口的性能，用相邻档位约束下的滚动规划估计长期收益，再通过双网络学习价值修正量。每次决策可保持区块大小，或向上、向下调整 10 笔。区块大小范围为 10 至 200 笔。
@@ -33,7 +35,7 @@ python evaluate.py static SA-DW-DQN
 python independent_check.py
 ```
 
-如需一次完成数据准备、全部对照、消融、绘图及追加迁移试验，运行 `python run.py all`。命令会重建同名输出文件。仅检查某个种子的训练可在准备数据后运行 `python sa_dw_dqn.py main --seed 17`。完整评估需要十个种子。
+如需复现同源曲线实验的数据准备、原对照、消融、绘图及追加迁移试验，运行 `python run.py all`。命令会重建同名输出文件。仅检查某个种子的训练可在准备数据后运行 `python sa_dw_dqn.py main --seed 17`。完整评估需要十个种子。
 
 ## 分阶段复现
 

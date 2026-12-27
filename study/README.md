@@ -1,5 +1,7 @@
 # 第三、四章实验记录
 
+[第四章分离测量点实验与第三章补充消融](control/README.md) · [基线论文与代码](control/baselines.csv) · [表 4-5(a)](control/archive/table_4_5_a.csv) · [表 4-5(b)](control/archive/table_4_5_b.csv) · [Fabric 实链验证脚本与独立预估](fabric/README.md)
+
 [以太坊主网公开交易池实验](mempool/README.md)收录 2025 年 3 月的[五分钟到达率](inputs/Mempool_5min.csv)、[表 3-2](cfad/table_3_2.csv)及[表 3-8 和表 4-10](mempool/transfer.csv)。当前三组负载为 Reserve、BTCUSDT 和 Mempool。早期 HTTP 日志及其结果仅作历史存档。
 
 [第三章表 3-2](cfad/table_3_2.csv) · [CFAD 代码与复核](cfad/README.md) · [表 3-4 与协同预测复核](regression/README.md) · [历史预测汇总](summary.csv) · [第四章主回放](replay/中文主表.csv) · [跨场景汇总](replay/totals.csv) · [方法与原始论文](rows.json) · [BibTeX](references.bib)
@@ -45,7 +47,7 @@ python -m pip install --no-deps --target study/upstream/deps einops==0.8.2 PyWav
 
 [launch.sh](launch.sh) 为每个模型启动独立进程，避免同名模块相互覆盖。仅在另行复现实验的独立副本中使用。已有同名指标时自动跳过。可在新目录复制根目录 forecast.py 和 study 下的脚本与 inputs、upstream 目录，保留原始输出。训练入口为 bash study/launch.sh ts WPMixer TimeKAN xPatch FreqMoE TimeMixer PatchTST TimesNet DLinear NS-Transformer CFAD。
 
-## 第四章 · 表 4-5 及补充分析
+## 第四章 · 表 4-5(c) 同源回放及补充分析
 
 [主表](replay/中文主表.csv) 汇总 3、5、7 个节点下的离线回放。13 种动态策略含本文方法，另有 20 个固定容量档位。SA-DW-DQN 的平均延迟为 0.220120 秒，吞吐量为 107.103699 TPS，综合评分为 0.157699，MPC 为 0.155608。在留出的 9 节点条件下，SA-DW-DQN 与 MPC 分别为 0.161938 和 0.163598。结论受性能曲面校准范围限制。
 
