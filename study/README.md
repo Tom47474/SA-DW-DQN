@@ -1,6 +1,6 @@
 # 第三、四章实验记录
 
-[第四章 SA-DW-DQN 实验与复核](control/refine/README.md) · [原回放与第三章补充消融](control/README.md) · [基线论文与代码](control/baselines.csv) · [表 4-5(a)](control/refine/results/table_4_5_a.csv) · [表 4-5(b)](control/refine/results/table_4_5_b.csv) · [Fabric 实链验证脚本与独立预估](fabric/README.md)
+[第四章 SA-DW-DQN 实验与复核](control/refine/README.md) · [原回放与第三章补充消融](control/README.md) · [基线论文与代码](control/baselines.csv) · [表 4-5(a)](control/refine/results/table_4_5_a.csv) · [表 4-5(b)](control/refine/results/table_4_5_b.csv) · [表 4-11 交易回执、实测结果与负载来源](fabric/README.md)
 
 [以太坊主网公开交易池实验](mempool/README.md)收录 2025 年 3 月的[五分钟到达率](inputs/Mempool_5min.csv)、[表 3-2](cfad/table_3_2.csv)及[表 3-8 和表 4-10](mempool/transfer.csv)。当前三组负载为 Reserve、BTCUSDT 和 Mempool。早期 HTTP 日志及其结果仅作历史存档。
 
