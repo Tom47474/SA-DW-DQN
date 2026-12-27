@@ -1,0 +1,59 @@
+name: Fabric three-orderer integration check
+on:
+  push:
+    branches: [bench/fabric-probe]
+permissions:
+  contents: read
+jobs:
+  live-check:
+    if: github.repository == 'Tom47474/SA-DW-DQN' && github.event.repository.private == false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    outputs:
+      detail: ${{ steps.detail.outputs.summary }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: study/fabric
+      - uses: actions/setup-go@v5
+        with:
+          go-version: '1.25.x'
+          cache: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Deploy, reconfigure and confirm 300 test transactions
+        run: |
+          set -o pipefail
+          bash study/fabric/ci/test.sh 2>&1 | tee "$RUNNER_TEMP/probe.log"
+      - id: detail
+        if: always()
+        run: |
+          python - <<'PY'
+          import os, pathlib, re
+          tmp=pathlib.Path(os.environ["RUNNER_TEMP"])
+          out=tmp/"evidence"
+          out.mkdir(exist_ok=True)
+          status=out/"stage.txt"
+          msg=status.read_text().strip() if status.exists() else 'startup failure'
+          if not (out/"probe.json").exists() and (tmp/"probe.log").exists():
+              lines=(tmp/"probe.log").read_text(errors="replace").splitlines()
+              errors=[l for l in lines if re.search('panic|fail|error|invalid|missing|unknown|not found|denied|no such|undefined|cannot|unable',l,re.I)]
+              msg+=' '+(errors or lines or ['unknown'])[-1][:170]
+          msg=re.sub('[^A-Za-z0-9 ._=/,():+-]', ' ',msg)
+          with open(os.environ['GITHUB_OUTPUT'],'a') as f: print('summary='+msg[:190],file=f)
+          PY
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: smoke-only
+          path: ${{ runner.temp }}/evidence
+          retention-days: 14
+  status:
+    needs: live-check
+    if: always()
+    runs-on: ubuntu-24.04
+    name: "Probe | ${{ needs.live-check.outputs.detail }}"
+    steps:
+      - run: echo 'See live-check for details'

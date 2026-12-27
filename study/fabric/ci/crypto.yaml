@@ -1,0 +1,20 @@
+OrdererOrgs:
+  - Name: Orderer
+    Domain: ordering.test
+    EnableNodeOUs: true
+    Specs:
+      - Hostname: osn1
+        SANS: [localhost, 127.0.0.1]
+      - Hostname: osn2
+        SANS: [localhost, 127.0.0.1]
+      - Hostname: osn3
+        SANS: [localhost, 127.0.0.1]
+PeerOrgs:
+  - Name: Org1
+    Domain: org1.test
+    EnableNodeOUs: true
+    Template:
+      Count: 1
+      SANS: [localhost, 127.0.0.1]
+    Users:
+      Count: 1

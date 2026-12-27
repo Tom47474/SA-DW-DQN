@@ -1,0 +1,60 @@
+Organizations:
+  - &Ordering
+    Name: OrdererMSP
+    ID: OrdererMSP
+    MSPDir: crypto/ordererOrganizations/ordering.test/msp
+    OrdererEndpoints: ["127.0.0.1:7050", "127.0.0.1:8050", "127.0.0.1:9050"]
+    Policies:
+      Readers: {Type: Signature, Rule: "OR('OrdererMSP.member')"}
+      Writers: {Type: Signature, Rule: "OR('OrdererMSP.member')"}
+      Admins: {Type: Signature, Rule: "OR('OrdererMSP.admin')"}
+  - &Org1
+    Name: Org1MSP
+    ID: Org1MSP
+    MSPDir: crypto/peerOrganizations/org1.test/msp
+    Policies:
+      Readers: {Type: Signature, Rule: "OR('Org1MSP.member')"}
+      Writers: {Type: Signature, Rule: "OR('Org1MSP.client','Org1MSP.admin')"}
+      Admins: {Type: Signature, Rule: "OR('Org1MSP.admin')"}
+      Endorsement: {Type: Signature, Rule: "OR('Org1MSP.peer')"}
+Channel: &Channel
+  Capabilities: {V2_0: true}
+  Policies: &Rules
+    Readers: {Type: ImplicitMeta, Rule: "ANY Readers"}
+    Writers: {Type: ImplicitMeta, Rule: "ANY Writers"}
+    Admins: {Type: ImplicitMeta, Rule: "MAJORITY Admins"}
+Orderer: &Orderer
+  OrdererType: etcdraft
+  EtcdRaft:
+    Consenters:
+      - Host: 127.0.0.1
+        Port: 7050
+        ClientTLSCert: crypto/ordererOrganizations/ordering.test/orderers/osn1.ordering.test/tls/server.crt
+        ServerTLSCert: crypto/ordererOrganizations/ordering.test/orderers/osn1.ordering.test/tls/server.crt
+      - Host: 127.0.0.1
+        Port: 8050
+        ClientTLSCert: crypto/ordererOrganizations/ordering.test/orderers/osn2.ordering.test/tls/server.crt
+        ServerTLSCert: crypto/ordererOrganizations/ordering.test/orderers/osn2.ordering.test/tls/server.crt
+      - Host: 127.0.0.1
+        Port: 9050
+        ClientTLSCert: crypto/ordererOrganizations/ordering.test/orderers/osn3.ordering.test/tls/server.crt
+        ServerTLSCert: crypto/ordererOrganizations/ordering.test/orderers/osn3.ordering.test/tls/server.crt
+  BatchTimeout: 2s
+  BatchSize: {MaxMessageCount: 50, AbsoluteMaxBytes: 10 MB, PreferredMaxBytes: 2 MB}
+  Organizations: [*Ordering]
+  Capabilities: {V2_0: true}
+  Policies:
+    <<: *Rules
+    BlockValidation: {Type: ImplicitMeta, Rule: "ANY Writers"}
+Application: &App
+  Organizations: [*Org1]
+  Capabilities: {V2_5: true}
+  Policies:
+    <<: *Rules
+    Endorsement: {Type: ImplicitMeta, Rule: "MAJORITY Endorsement"}
+    LifecycleEndorsement: {Type: ImplicitMeta, Rule: "MAJORITY Endorsement"}
+Profiles:
+  Bench:
+    <<: *Channel
+    Orderer: *Orderer
+    Application: *App

@@ -11,8 +11,8 @@ import { finished } from 'node:stream/promises';
 const e = process.env;
 const [mode, rateStr, file] = process.argv.slice(2);
 const rate = Number(rateStr);
-if (!['check', 'send'].includes(mode) || e.TEST_ONLY !== 'YES' ||
-    (mode === 'send' && !(file && 0 < rate && rate <= 185))) {
+if (!['check', 'send', 'probe'].includes(mode) || e.TEST_ONLY !== 'YES' ||
+    (mode !== 'check' && !(file && 0 < rate && rate <= 185))) {
     throw Error('Use run.py on an isolated benchmark channel');
 }
 const peer = new grpc.Client(e.ENDPOINT, grpc.credentials.createSsl(readFileSync(e.PEER_CA)),
@@ -31,10 +31,10 @@ const run = randomUUID();
 try {
     // An absent asset is the expected answer. Also warm up the connection.
     await contract.evaluateTransaction('AssetExists', run);
-    if (mode === 'send') {
+    if (mode !== 'check') {
         const stream = createWriteStream(file, {flags: 'wx', mode: 0o600});
         const done = finished(stream);
-        const duration = 300;
+        const duration = mode === 'probe' ? 4 : 300;
         const planned = Math.round(duration * rate);
         const pending = new Set();
         const start = performance.now();
