@@ -1,0 +1,2 @@
+evidence,dataset,method,latency_s,tps,J,planned,valid,invalid,unconfirmed,dropped,config_change_s,valid_per_active_drain_change_s
+FABRIC_GATEWAY,BTCUSDT,MINTO-DQN,0.08728878510527066,67.6361111111111,0.12544588522514244,243545,243545,0,0,0,0.0,67.32351818841828

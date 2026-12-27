@@ -1,0 +1,2 @@
+evidence,dataset,method,latency_s,tps,J,planned,valid,invalid,unconfirmed,dropped,config_change_s,valid_per_active_drain_change_s
+FABRIC_GATEWAY,Reserve,MINTO-DQN,0.08866866649706079,165.60833333333332,0.36968650008480286,596323,596323,0,0,0,1.198517484999229,164.68920531261062

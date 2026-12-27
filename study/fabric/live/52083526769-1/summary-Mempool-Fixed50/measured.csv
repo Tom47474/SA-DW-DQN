@@ -1,0 +1,2 @@
+evidence,dataset,method,latency_s,tps,J,planned,valid,invalid,unconfirmed,dropped,config_change_s,valid_per_active_drain_change_s
+FABRIC_GATEWAY,Mempool,Fixed50,0.18175924417124575,154.93055555555557,0.29644676680326604,558126,558126,0,0,0,0.0,154.25070802782497

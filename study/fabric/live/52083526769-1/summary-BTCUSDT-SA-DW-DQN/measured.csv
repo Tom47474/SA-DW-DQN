@@ -1,0 +1,2 @@
+evidence,dataset,method,latency_s,tps,J,planned,valid,invalid,unconfirmed,dropped,config_change_s,valid_per_active_drain_change_s
+FABRIC_GATEWAY,BTCUSDT,SA-DW-DQN,0.1033071896573326,67.6361111111111,0.11743668294911147,243545,243545,0,0,0,0.0,67.31874953428604

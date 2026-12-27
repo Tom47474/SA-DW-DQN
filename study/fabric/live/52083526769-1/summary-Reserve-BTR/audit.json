@@ -1,0 +1,264 @@
+{
+  "GITHUB_RUN_ID": "52083526769",
+  "GITHUB_RUN_ATTEMPT": "1",
+  "GITHUB_SHA": "082bfceff6a2472594ed23fe28dcbb61ec7f4566",
+  "RUNNER_OS": "Linux",
+  "RUNNER_ARCH": "X64",
+  "ImageVersion": "20261129.29.1",
+  "cores": 4,
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "logs": {
+    "1_Reserve_BTR_1.jsonl": {
+      "sha256": "a708326e36a2eba919c1bee9d35223901206e1af21cfbbaa164970fccb72677b",
+      "first": {
+        "i": 1,
+        "tx": "c48c674997ca8a31bb30e953821956fde88dfe138bde2df17e6d45384eec3aaa",
+        "block": "4",
+        "outcome": "VALID",
+        "at_ms": 5.244369000000006,
+        "commit_ms": 94.24970200000001,
+        "latency_ms": 89.00533300000001
+      },
+      "last": {
+        "i": 51930,
+        "tx": "8d41bc9ae582e9ff0736370f8c8973d52ae52244728a9c276668bf1f13b7fc6d",
+        "block": "5197",
+        "outcome": "VALID",
+        "at_ms": 299996.798941,
+        "commit_ms": 302008.46765299997,
+        "latency_ms": 2011.6687119999551
+      }
+    },
+    "1_Reserve_BTR_2.jsonl": {
+      "sha256": "664a51b17e6037fea904c2b19185bf25eade51404d0009813779f65ec92bcc6c",
+      "first": {
+        "i": 7,
+        "tx": "da542210de71ae51592c80a4a908d1550ea7f77708afef4b239d1edba7cae31b",
+        "block": "5198",
+        "outcome": "VALID",
+        "at_ms": 46.123583000000025,
+        "commit_ms": 88.097095,
+        "latency_ms": 41.97351199999997
+      },
+      "last": {
+        "i": 49233,
+        "tx": "2a422ea64b121c58775a143bbeebcbac1dba46fe0416db1c7d91d2814ae058b1",
+        "block": "10121",
+        "outcome": "VALID",
+        "at_ms": 299990.713362,
+        "commit_ms": 301984.39316599997,
+        "latency_ms": 1993.6798039999558
+      }
+    },
+    "1_Reserve_BTR_3.jsonl": {
+      "sha256": "88e8bea7ec4226e5e10cffcf3aa82bb2c1370798f42e64123a55436b8464ed7a",
+      "first": {
+        "i": 8,
+        "tx": "a3eabdbc9d2195841350b52fa513428bb027ca62484fb40fa607c8678af50a10",
+        "block": "10122",
+        "outcome": "VALID",
+        "at_ms": 51.95650299999997,
+        "commit_ms": 86.812738,
+        "latency_ms": 34.85623500000003
+      },
+      "last": {
+        "i": 47881,
+        "tx": "a029a9bfcb21478b46ba04c8019e1b87e8ddebed61208ed996ca2d722c9c3408",
+        "block": "14910",
+        "outcome": "VALID",
+        "at_ms": 299988.161866,
+        "commit_ms": 301994.075059,
+        "latency_ms": 2005.9131930000149
+      }
+    },
+    "1_Reserve_BTR_4.jsonl": {
+      "sha256": "1be473c718b0254af87b30bc0eb8250746d97fbd3d70cd0440c89aeb1f4d0a92",
+      "first": {
+        "i": 8,
+        "tx": "244cdd00d4a6f64cc713db6ae6b93c49dd2c52cefda271adcd9360b931ec2c1d",
+        "block": "14911",
+        "outcome": "VALID",
+        "at_ms": 53.87680999999998,
+        "commit_ms": 89.79547100000002,
+        "latency_ms": 35.91866100000004
+      },
+      "last": {
+        "i": 46412,
+        "tx": "e09584e160ac63b0cf7069fb97b8cf6fab02002818b0687e5fd058d34b525c9a",
+        "block": "19552",
+        "outcome": "VALID",
+        "at_ms": 299988.67248799995,
+        "commit_ms": 301988.869852,
+        "latency_ms": 2000.1973640000215
+      }
+    },
+    "1_Reserve_BTR_5.jsonl": {
+      "sha256": "fe928a28619fea68cb243e6525b57b10b468df08a5cfacaee016709f99d05089",
+      "first": {
+        "i": 8,
+        "tx": "3dcc09be6b0fce0e1d402421c6402397dafaf9f7604b3be8f4dae9518942de08",
+        "block": "19553",
+        "outcome": "VALID",
+        "at_ms": 53.44267900000003,
+        "commit_ms": 92.64417,
+        "latency_ms": 39.201490999999976
+      },
+      "last": {
+        "i": 48404,
+        "tx": "4dd67d464060ffa44233a1220024fc1d1591ec866e5008d4449d9802123b7f3c",
+        "block": "24393",
+        "outcome": "VALID",
+        "at_ms": 299993.844659,
+        "commit_ms": 301981.819421,
+        "latency_ms": 1987.974762000027
+      }
+    },
+    "1_Reserve_BTR_6.jsonl": {
+      "sha256": "2be20467a9163582ba9ed3fe4d502bb0a9f20abfc1cf94f6358c4c562feef871",
+      "first": {
+        "i": 6,
+        "tx": "d23953f68bf28885a940b37ac9090f584ee2c0d3f34f901bf49f700ae552e4b7",
+        "block": "24394",
+        "outcome": "VALID",
+        "at_ms": 36.81335299999998,
+        "commit_ms": 84.195618,
+        "latency_ms": 47.38226500000002
+      },
+      "last": {
+        "i": 51203,
+        "tx": "a6c48674680f1e10effc6e7fc69cc2857b210852180f2806392b87e3762a2e1a",
+        "block": "29514",
+        "outcome": "VALID",
+        "at_ms": 299955.85293800005,
+        "commit_ms": 300004.185439,
+        "latency_ms": 48.33250099996803
+      }
+    },
+    "1_Reserve_BTR_7.jsonl": {
+      "sha256": "bcbac1abad8b2e57abd9a3f5e19550800d6ff3688c3d57bb970f59915cbf50d2",
+      "first": {
+        "i": 5,
+        "tx": "bff19d12627c8aedb9d2af5ebde6e8d33d0c2dfb43a0ac429a1be73630a8ed11",
+        "block": "29515",
+        "outcome": "VALID",
+        "at_ms": 30.419238999999976,
+        "commit_ms": 88.71697099999997,
+        "latency_ms": 58.297731999999996
+      },
+      "last": {
+        "i": 54950,
+        "tx": "0d52013bee62ab4ee5c19a210e63881840ada2a6e65388039b3e9edccea5e287",
+        "block": "35010",
+        "outcome": "VALID",
+        "at_ms": 299951.73958099994,
+        "commit_ms": 301965.31389,
+        "latency_ms": 2013.574309000047
+      }
+    },
+    "1_Reserve_BTR_8.jsonl": {
+      "sha256": "d13d69848e64ba55c7af5f367b68c3a70e4f0a39e9d1d66f5f834b3d664272a1",
+      "first": {
+        "i": 19,
+        "tx": "7f4565ae6ef05ab64f6108c1c17dc9ad2d6b7f2569487e8feea4d030e0719efe",
+        "block": "35012",
+        "outcome": "VALID",
+        "at_ms": 114.81510399999999,
+        "commit_ms": 155.03140399999998,
+        "latency_ms": 40.21629999999999
+      },
+      "last": {
+        "i": 50582,
+        "tx": "f018dfa00b3cc2d953246344db304b0917d4fb6c8774982757d3b77ae7c27de5",
+        "block": "37541",
+        "outcome": "VALID",
+        "at_ms": 299969.896207,
+        "commit_ms": 301971.68641799997,
+        "latency_ms": 2001.790210999956
+      }
+    },
+    "1_Reserve_BTR_9.jsonl": {
+      "sha256": "88ce296e36456a47b629c45c81a5eb418b0c744f469b50e9cd997aa9a52f3c26",
+      "first": {
+        "i": 0,
+        "tx": "586cb78aeeb144acddbcadfc48810df527eab6a1b6727a005826dfe6872b30d3",
+        "block": "37543",
+        "outcome": "VALID",
+        "at_ms": 0.062293000000011034,
+        "commit_ms": 186.56703900000002,
+        "latency_ms": 186.504746
+      },
+      "last": {
+        "i": 53812,
+        "tx": "9973fff3c9f40c0580756a51c4240ffa79a4a0c5f29adb10a6bf3e798511c521",
+        "block": "39336",
+        "outcome": "VALID",
+        "at_ms": 299956.471182,
+        "commit_ms": 300013.046138,
+        "latency_ms": 56.57495599996764
+      }
+    },
+    "1_Reserve_BTR_10.jsonl": {
+      "sha256": "23426e671587d304c2f177fce052154db144643af7b36255ebdd6ba06ea6c1ab",
+      "first": {
+        "i": 39,
+        "tx": "418204db45424c84f5d4211a9286806f90444a1f646ecc502c5e933b9a533aaa",
+        "block": "39338",
+        "outcome": "VALID",
+        "at_ms": 253.98405499999998,
+        "commit_ms": 284.2863020000001,
+        "latency_ms": 30.30224700000008
+      },
+      "last": {
+        "i": 46094,
+        "tx": "75b1d0af8b6447ab31c1a510302d8350995f54ac859307bdd9b493392c5757b8",
+        "block": "40490",
+        "outcome": "VALID",
+        "at_ms": 299873.248916,
+        "commit_ms": 301802.460633,
+        "latency_ms": 1929.2117169999983
+      }
+    },
+    "1_Reserve_BTR_11.jsonl": {
+      "sha256": "8de6ecbd086e0b8d012c5f644624a1eb565e98bc64c0957f91f82a077fb5c901",
+      "first": {
+        "i": 1,
+        "tx": "1d703d0521caf43e1f218fc575573cc0e8343834fcea9df7b2f329fe4d4bb983",
+        "block": "40492",
+        "outcome": "VALID",
+        "at_ms": 5.231479000000007,
+        "commit_ms": 199.54835799999998,
+        "latency_ms": 194.31687899999997
+      },
+      "last": {
+        "i": 48301,
+        "tx": "79d1f83a86705c4506ba61c6b84e7baea5d995c59277802fce2eca4585d84fdf",
+        "block": "42102",
+        "outcome": "VALID",
+        "at_ms": 299989.23592500004,
+        "commit_ms": 301993.622569,
+        "latency_ms": 2004.3866439999547
+      }
+    },
+    "1_Reserve_BTR_12.jsonl": {
+      "sha256": "f52fab6b13fca316ebecd3237f3e5c48b2a92794cc68bea2488452ed33918203",
+      "first": {
+        "i": 19,
+        "tx": "995fca277f3ae14a27185658d5d6e2ec4904ec8f08bfca0b33633151b7ded871",
+        "block": "42104",
+        "outcome": "VALID",
+        "at_ms": 121.35537,
+        "commit_ms": 147.211911,
+        "latency_ms": 25.856540999999993
+      },
+      "last": {
+        "i": 47462,
+        "tx": "2ce509d73c60ba56ea1071011b33c1f715458d56c70a7cd968cc2fa3d436f177",
+        "block": "44477",
+        "outcome": "VALID",
+        "at_ms": 299987.85295300005,
+        "commit_ms": 301988.940276,
+        "latency_ms": 2001.087322999956
+      }
+    }
+  }
+}

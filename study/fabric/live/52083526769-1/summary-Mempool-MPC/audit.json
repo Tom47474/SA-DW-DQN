@@ -1,0 +1,264 @@
+{
+  "GITHUB_RUN_ID": "52083526769",
+  "GITHUB_RUN_ATTEMPT": "1",
+  "GITHUB_SHA": "082bfceff6a2472594ed23fe28dcbb61ec7f4566",
+  "RUNNER_OS": "Linux",
+  "RUNNER_ARCH": "X64",
+  "ImageVersion": "20261129.29.1",
+  "cores": 4,
+  "cpu": "Intel(R) Xeon(R) 6975P-C",
+  "logs": {
+    "1_Mempool_MPC_1.jsonl": {
+      "sha256": "2c30fafac911189349a70d5133298382609c8d5972065b8304b81c3e98f5160b",
+      "first": {
+        "i": 9,
+        "tx": "7ca90ee14160319c76f1b1538eb7b72d500ca66ad96d8f19359d03fab0d714f1",
+        "block": "4",
+        "outcome": "VALID",
+        "at_ms": 48.270713,
+        "commit_ms": 81.282308,
+        "latency_ms": 33.011595
+      },
+      "last": {
+        "i": 55498,
+        "tx": "8734e3530472113341a56587c232eae29c4f41624b035290d0009bdbc4ed645a",
+        "block": "5553",
+        "outcome": "VALID",
+        "at_ms": 299988.12481,
+        "commit_ms": 300004.21543800004,
+        "latency_ms": 16.090628000034485
+      }
+    },
+    "1_Mempool_MPC_2.jsonl": {
+      "sha256": "20d56b0dafa3d5f21f56b8e51ab19166d803fffb1fafb3f528c2eb6d90525d4e",
+      "first": {
+        "i": 19,
+        "tx": "9a95a14d05bfba44838a9bec26836f069376fb9c497b21cff509f07b9fab31d6",
+        "block": "5555",
+        "outcome": "VALID",
+        "at_ms": 114.49238700000001,
+        "commit_ms": 129.911456,
+        "latency_ms": 15.419068999999979
+      },
+      "last": {
+        "i": 50142,
+        "tx": "df1c1f53f671df15f0f2db02d44715866b2ee43fcd1a4d9216ed10fd05be47be",
+        "block": "8062",
+        "outcome": "VALID",
+        "at_ms": 299969.345908,
+        "commit_ms": 301969.079019,
+        "latency_ms": 1999.7331109999795
+      }
+    },
+    "1_Mempool_MPC_3.jsonl": {
+      "sha256": "cfc3dd3989914d8f9444cd68d2096be16b70ffb1824967934dee5c9c941eb078",
+      "first": {
+        "i": 29,
+        "tx": "e0c414fe3dafbb661fddc2d3da82adf177f4fb143fc6ec4e4908a4bff884431b",
+        "block": "8064",
+        "outcome": "VALID",
+        "at_ms": 201.799371,
+        "commit_ms": 219.256099,
+        "latency_ms": 17.456728
+      },
+      "last": {
+        "i": 43056,
+        "tx": "395f79c2326e64a1636f62e4f6dad8953a18af3104339077ed9118e07195fd96",
+        "block": "9499",
+        "outcome": "VALID",
+        "at_ms": 299940.569706,
+        "commit_ms": 301910.29919399996,
+        "latency_ms": 1969.7294879999827
+      }
+    },
+    "1_Mempool_MPC_4.jsonl": {
+      "sha256": "5e70a6fc0deee9f178f8df8c89b3b7cd32292a2ddf04ec33f51e3be3a0a3373f",
+      "first": {
+        "i": 19,
+        "tx": "39d38ef64e8d6fcc1ce193146e3bee6d130a4c015fa81bf392578149c88bc819",
+        "block": "9501",
+        "outcome": "VALID",
+        "at_ms": 172.895097,
+        "commit_ms": 187.07022500000002,
+        "latency_ms": 14.17512800000003
+      },
+      "last": {
+        "i": 33024,
+        "tx": "c4a8346ec7e05dc6dd1b83dc81550858181f11cc4dbbc3f1fd8cfe79b3a53839",
+        "block": "11152",
+        "outcome": "VALID",
+        "at_ms": 299950.57434500003,
+        "commit_ms": 301924.59504600003,
+        "latency_ms": 1974.0207010000013
+      }
+    },
+    "1_Mempool_MPC_5.jsonl": {
+      "sha256": "c492732ca3ac851ddc1bbcaaea9f742547ff1a16194c4643a1f1b65006a35b74",
+      "first": {
+        "i": 9,
+        "tx": "7cba9bacb38c15b23c317373c08ecc4c9c4eb1ebab7cfed1f419b662fd9badd7",
+        "block": "11154",
+        "outcome": "VALID",
+        "at_ms": 57.26486399999999,
+        "commit_ms": 68.95399799999998,
+        "latency_ms": 11.689133999999996
+      },
+      "last": {
+        "i": 47424,
+        "tx": "8f0bb7994c0934fd4a1553360b2161412c7f1d0d3b6dcc5099839c52a452c3e5",
+        "block": "15896",
+        "outcome": "VALID",
+        "at_ms": 299987.861363,
+        "commit_ms": 301972.51804,
+        "latency_ms": 1984.6566769999918
+      }
+    },
+    "1_Mempool_MPC_6.jsonl": {
+      "sha256": "c0eed2d4c4333a7fb876cd8d07976ab5d83fac1c0baecc23d0a86f76a691278c",
+      "first": {
+        "i": 19,
+        "tx": "d54a686a4509b76f308c4451157f0e4163bb44c29cbbcc59a353d41511f0b373",
+        "block": "15898",
+        "outcome": "VALID",
+        "at_ms": 126.884557,
+        "commit_ms": 141.056856,
+        "latency_ms": 14.17229900000001
+      },
+      "last": {
+        "i": 44836,
+        "tx": "bec1f849b43d2f961dc1d8a7d02fef3c644a2e1aa8cdbbb161b1d9936982a7ab",
+        "block": "18139",
+        "outcome": "VALID",
+        "at_ms": 299972.120538,
+        "commit_ms": 300004.032252,
+        "latency_ms": 31.911713999987114
+      }
+    },
+    "1_Mempool_MPC_7.jsonl": {
+      "sha256": "7469b7f761e4e62bd01b643195e74d05051cec12145893de521ee15496bc9223",
+      "first": {
+        "i": 19,
+        "tx": "31d29fa4faf12c4106fdb9babbff2721d3f8edb546cda62ff5f876b2dd0820f3",
+        "block": "18140",
+        "outcome": "VALID",
+        "at_ms": 114.102949,
+        "commit_ms": 128.11020500000004,
+        "latency_ms": 14.00725600000004
+      },
+      "last": {
+        "i": 49644,
+        "tx": "86f46a6ba1b61030b79815267b853295425d18895a5852e78fdcc660073334fa",
+        "block": "20622",
+        "outcome": "VALID",
+        "at_ms": 299992.64983099996,
+        "commit_ms": 301980.03339199995,
+        "latency_ms": 1987.383560999995
+      }
+    },
+    "1_Mempool_MPC_8.jsonl": {
+      "sha256": "303e5690e081a271a32c83a9a84655d5286459ed0bd07a762e892f389d2d0a2e",
+      "first": {
+        "i": 6,
+        "tx": "44190ec32d9cdd73d1d0b2f3ec6d38c232d58edd3ba5d66906884158589489d4",
+        "block": "20624",
+        "outcome": "VALID",
+        "at_ms": 40.495576,
+        "commit_ms": 209.267763,
+        "latency_ms": 168.772187
+      },
+      "last": {
+        "i": 44853,
+        "tx": "6578275ff0bc154c317ae710a5187db440092ae3ceeb8faa6b6e4642d8c28130",
+        "block": "22119",
+        "outcome": "VALID",
+        "at_ms": 299957.859635,
+        "commit_ms": 301949.172651,
+        "latency_ms": 1991.313015999971
+      }
+    },
+    "1_Mempool_MPC_9.jsonl": {
+      "sha256": "049aa6133a03995d26777f3c707a99a863e706f039125f8661938f6529412089",
+      "first": {
+        "i": 19,
+        "tx": "e903d8a79f4df152cf664df000fe6ab7d4bec244244c5f24c567c72d8e85ceaf",
+        "block": "22121",
+        "outcome": "VALID",
+        "at_ms": 143.129339,
+        "commit_ms": 156.771219,
+        "latency_ms": 13.641880000000015
+      },
+      "last": {
+        "i": 39528,
+        "tx": "89d44a1ef36d25566f1af444131249853bfee509557f703f5caf628c2f2f3aa8",
+        "block": "24097",
+        "outcome": "VALID",
+        "at_ms": 299962.594053,
+        "commit_ms": 301914.47822299995,
+        "latency_ms": 1951.8841699999757
+      }
+    },
+    "1_Mempool_MPC_10.jsonl": {
+      "sha256": "8521b1754cfef1dec20d0a282db47717d49b88c020fc8c2bdcd4794cfd385862",
+      "first": {
+        "i": 0,
+        "tx": "319c4166fd69cf548294cf3177646aef03848c9be61a80234a6ab781c50961f3",
+        "block": "24099",
+        "outcome": "VALID",
+        "at_ms": 0.045401999999995724,
+        "commit_ms": 62.523807000000005,
+        "latency_ms": 62.47840500000001
+      },
+      "last": {
+        "i": 53908,
+        "tx": "29c1aa32df88470756212f7778e8488097968f5dec605e68a634e6e25ecd973e",
+        "block": "29489",
+        "outcome": "VALID",
+        "at_ms": 299987.385154,
+        "commit_ms": 300000.85454800003,
+        "latency_ms": 13.46939400001429
+      }
+    },
+    "1_Mempool_MPC_11.jsonl": {
+      "sha256": "2d1210162984687ff8b187749eedc791a1049ab5fda032792bd83e5b627f3a7e",
+      "first": {
+        "i": 0,
+        "tx": "6bb5608e2069c66db02e6903a0f1f591760e342f687d7c62ae3bb6036c5090c4",
+        "block": "29491",
+        "outcome": "VALID",
+        "at_ms": 0.04680799999999863,
+        "commit_ms": 119.46562700000001,
+        "latency_ms": 119.41881900000001
+      },
+      "last": {
+        "i": 55498,
+        "tx": "262ffd4c1510d3b9a725b881420f7009749bebc97333c13e3a99d09725501399",
+        "block": "32265",
+        "outcome": "VALID",
+        "at_ms": 299989.53418,
+        "commit_ms": 300019.19076800003,
+        "latency_ms": 29.65658800001256
+      }
+    },
+    "1_Mempool_MPC_12.jsonl": {
+      "sha256": "f1ad9cfe18b2404081168348f99b52bda15b58b3d5e58058bcd5636ec0e39784",
+      "first": {
+        "i": 0,
+        "tx": "f74d40d97c5b9bff7afb788a768e4aa6ed28e8c9fb52a29e34ffcb130ef4e094",
+        "block": "32267",
+        "outcome": "VALID",
+        "at_ms": 0.044924000000008846,
+        "commit_ms": 227.37178300000002,
+        "latency_ms": 227.326859
+      },
+      "last": {
+        "i": 40664,
+        "tx": "abf7f93169d2f901b9e3a080578125e79fa92470e2d301afa3f20dd95c50721e",
+        "block": "33622",
+        "outcome": "VALID",
+        "at_ms": 299942.955093,
+        "commit_ms": 301854.718741,
+        "latency_ms": 1911.7636479999637
+      }
+    }
+  }
+}
