@@ -7,7 +7,9 @@ import numpy as np
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parent / "control"))
-from design import DATA, S, out, lookup, path, surface
+from design import DATA, S, lookup, path, surface
+
+out = HERE.parent / "control" / "refine" / "results"
 
 METHODS = ["Fixed50", "LearningChain", "MPC", "SA-DW-DQN"]
 

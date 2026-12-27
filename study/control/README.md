@@ -1,5 +1,7 @@
 # 第四章的调优对比与第三章补充消融
 
+[当前论文的表格、策略与独立复核](refine/README.md)已单独归档。以下保留原始对照、训练设置与初次回放记录，供追溯。
+
 [表 4-5(a) 综合评分](archive/table_4_5_a.csv) · [表 4-5(b) 延迟与吞吐量](archive/table_4_5_b.csv) · [方法、文献与实现位置](baselines.csv) · [全量指标](archive/summary.csv) · [配对区间](archive/paired.csv) · [验证曲线](archive/validation.csv)
 
 ## 实验范围
