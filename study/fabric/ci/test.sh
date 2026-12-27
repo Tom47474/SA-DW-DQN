@@ -21,6 +21,19 @@ trap finish EXIT
 bash "$src/ci/prepare.sh"
 stage=channel
 source "$src/ci/start.sh"
-stage=probe
-python "$src/ci/smoke.py"
+if [[ $# == 2 ]]; then
+ stage=measurement
+ date -u +%FT%TZ >"$out/start.txt"
+ python "$src/run.py" --test-channel bench --dataset "$1" --method "$2"
+ date -u +%FT%TZ >"$out/end.txt"
+ stage=verification
+ run=("$src"/runs/*)
+ [[ ${#run[@]} == 1 ]]
+ python "$src/report.py" "${run[0]}"
+ for n in 1 2 3; do admin "$n" list >"$out/orderer$n.txt"; done
+ python "$src/ci/extract.py" "${run[0]}" "$out"
+else
+ stage=probe
+ python "$src/ci/smoke.py"
+fi
 stage=passed

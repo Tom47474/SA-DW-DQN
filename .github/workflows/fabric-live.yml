@@ -1,0 +1,73 @@
+name: Fabric table 4-11 live replay
+on:
+  push:
+    branches: [bench/fabric-table411]
+permissions:
+  contents: read
+jobs:
+  replay:
+    if: github.repository == 'Tom47474/SA-DW-DQN' && github.event.repository.private == false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 110
+    strategy:
+      fail-fast: false
+      max-parallel: 12
+      matrix:
+        method: [Fixed50, LearningChain, MPC, RLChain, ROBB, BTR, MINTO-DQN, SA-DW-DQN]
+        dataset: [Reserve, BTCUSDT, Mempool]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: study/fabric
+      - uses: actions/setup-go@v5
+        with:
+          go-version: '1.25.x'
+          cache: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Deploy Fabric and replay twelve five-minute windows
+        run: bash study/fabric/ci/test.sh "${{ matrix.dataset }}" "${{ matrix.method }}"
+      - name: Archive transaction receipts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: raw-${{ matrix.dataset }}-${{ matrix.method }}
+          path: study/fabric/runs/
+          retention-days: 90
+          if-no-files-found: error
+      - name: Archive summaries with audit samples
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: summary-${{ matrix.dataset }}-${{ matrix.method }}
+          path: ${{ runner.temp }}/evidence
+          retention-days: 90
+          if-no-files-found: error
+  archive:
+    if: always() && needs.replay.result != 'skipped'
+    needs: replay
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: study/fabric
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: summary-*
+          path: study/fabric/live/${{ github.run_id }}-${{ github.run_attempt }}
+      - name: Save only the evidence files on a separate branch
+        run: |
+          ref="evidence/table411-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"
+          git switch -c "$ref"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f -- "study/fabric/live/$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"/summary-*/{stage.txt,*.json,*.csv,*.jsonl,COMPLETE,*.txt} 2>/dev/null || {
+            git add -f -- "study/fabric/live/$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT/"
+          }
+          git commit -m "Archive Fabric Gateway measurements from run $GITHUB_RUN_ID attempt $GITHUB_RUN_ATTEMPT"
+          git push origin "HEAD:refs/heads/$ref"
