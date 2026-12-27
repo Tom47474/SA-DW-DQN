@@ -1,0 +1,26 @@
+name: Keep the Fabric data archive separate from software releases
+on:
+  push:
+    branches: [bench/nonlatest-52083526769]
+permissions:
+  contents: write
+jobs:
+  data-only:
+    if: github.repository == 'Tom47474/SA-DW-DQN'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 3
+    steps:
+      - name: Exclude only the data record from software latest
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          path="repos/$GITHUB_REPOSITORY/releases"
+          id=499449097
+          test "$(gh api "$path/$id" --jq .tag_name)" = "data-fabric-52083526769"
+          gh api -X PATCH "$path/$id" -f make_latest=false --jq .tag_name
+          sleep 5
+          if [ "$(gh api "$path/latest" --jq .id 2>/dev/null || true)" = "$id" ]; then
+            gh api -X PATCH "$path/$id" -f make_latest=false -F prerelease=true --jq .prerelease
+          fi
+          test "$(gh api "$path/$id" --jq '.assets|length')" = 28
