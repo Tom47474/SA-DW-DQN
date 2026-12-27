@@ -49,7 +49,8 @@ printf '#!/bin/sh\nset -eu\ngrep -q ccaas "$2/metadata.json"\n' >builder/bin/det
 printf '#!/bin/sh\nset -eu\ncp "$1/connection.json" "$3/"\n' >builder/bin/build
 printf '#!/bin/sh\nset -eu\nmkdir -p "$2/chaincode/server"\ncp "$1/connection.json" "$2/chaincode/server/"\n' >builder/bin/release
 chmod +x builder/bin/*
-sed -i "s|/opt/hyperledger/ccaas_builder|$DIR/builder|g" config/core.yaml
+sed -i "s|/opt/hyperledger/ccaas_builder|$DIR/builder|g;s|/var/hyperledger/production|$DIR/peerdata|g" config/core.yaml
+export CORE_LEDGER_SNAPSHOTS_ROOTDIR="$DIR/snapshots"
 export CORE_PEER_ID=peer0.org1.test CORE_PEER_ADDRESS="$ENDPOINT" CORE_PEER_LISTENADDRESS="$ENDPOINT"
 export CORE_PEER_LOCALMSPID=Org1MSP CORE_PEER_MSPCONFIGPATH="$PEERDIR/msp" CORE_PEER_FILESYSTEMPATH="$DIR/peerdata"
 export CORE_PEER_TLS_ENABLED=true CORE_PEER_TLS_CERT_FILE="$PEERDIR/tls/server.crt" CORE_PEER_TLS_KEY_FILE="$PEERDIR/tls/server.key" CORE_PEER_TLS_ROOTCERT_FILE="$PEER_CA"
@@ -58,7 +59,7 @@ export CORE_PEER_CHAINCODELISTENADDRESS=127.0.0.1:7052 CORE_OPERATIONS_LISTENADD
 peer node start >peer.log 2>&1 &
 echo "$!" >>nodes.pid
 export CORE_PEER_MSPCONFIGPATH="$PEERORG/users/Admin@org1.test/msp"
-retry ready 8444
+retry ready 8444 || { head -n 12 peer.log; exit 1; }
 retry peer channel join -b genesis.block
 printf '{"type":"ccaas","label":"basic_1","path":""}\n' >metadata.json
 printf '{"address":"127.0.0.1:19999","dial_timeout":"10s","tls_required":false}\n' >connection.json
