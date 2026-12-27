@@ -1,8 +1,9 @@
 """Specify a peak-hour workload from existing archived decisions. No network access."""
 
 import csv
-from pathlib import Path
 import sys
+from pathlib import Path
+
 import numpy as np
 
 HERE = Path(__file__).resolve().parent
@@ -11,7 +12,16 @@ from design import DATA, S, lookup, path, surface
 
 out = HERE.parent / "control" / "refine" / "results"
 
-METHODS = ["Fixed50", "LearningChain", "MPC", "SA-DW-DQN"]
+METHODS = [
+    "Fixed50",
+    "LearningChain",
+    "MPC",
+    "RLChain",
+    "ROBB",
+    "BTR",
+    "MINTO-DQN",
+    "SA-DW-DQN",
+]
 
 
 def save(name, fields, rows):
@@ -30,11 +40,15 @@ def build():
         rates = path(ds)[-1728:]
         first = int(rates.reshape(-1, 12).mean(axis=1).argmax()) * 12
         hours = rates[first : first + 12]
-        stamps = list(csv.reader(open(S / "inputs" / f"{ds}_5min.csv")))[-1728:]
-        actions = np.load(out / f"{ds}.npz")
+        with (S / "inputs" / f"{ds}_5min.csv").open() as source:
+            stamps = list(csv.reader(source))[-1728:]
+        with np.load(out / f"{ds}.npz") as archive:
+            actions = {
+                m: archive[m][0, 0].astype(int) for m in METHODS if m != "Fixed50"
+            }
         # First seed, 3 orderers, initial capacity 50 at the start of the full replay.
         for m in METHODS:
-            b = np.full(1728, 4) if m == "Fixed50" else actions[m][0, 0].astype(int)
+            b = np.full(1728, 4) if m == "Fixed50" else actions[m]
             previous = 4 if first == 0 else int(b[first - 1])
             selected = b[first : first + 12]
             assert np.max(abs(np.diff(np.r_[previous, selected]))) <= 1
@@ -56,6 +70,8 @@ def build():
                 0, dtype=float
             )
             estimates.append(["PROJECTION_ONLY", ds, m, l, p, 0.5 * (p / 200 - l)])
+    assert len(estimates) == len(DATA) * len(METHODS) == 24
+    assert len(plans) == 12 * len(estimates)
     save(
         "schedule.csv",
         "dataset,method,window,test_window,source_time,rate_tps,previous_size,size",
