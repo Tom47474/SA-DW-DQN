@@ -1,0 +1,2 @@
+evidence,dataset,method,latency_s,tps,J,planned,valid,invalid,unconfirmed,dropped,config_change_s,valid_per_active_drain_change_s
+FABRIC_GATEWAY,BTCUSDT,MPC,0.08720888638198698,67.6361111111111,0.12548583458678428,243545,243545,0,0,0,0.0,67.32345974491858

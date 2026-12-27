@@ -1,0 +1,2 @@
+evidence,dataset,method,latency_s,tps,J,planned,valid,invalid,unconfirmed,dropped,config_change_s,valid_per_active_drain_change_s
+FABRIC_GATEWAY,Mempool,LearningChain,0.08363115573929254,154.99444444444444,0.3456705332414648,558126,558126,0,0,0,2.610892402999184,154.25693800215217

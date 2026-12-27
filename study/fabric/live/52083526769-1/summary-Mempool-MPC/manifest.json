@@ -1,0 +1,10 @@
+{
+  "channel": "bench",
+  "initial": 50,
+  "initial_sequence": 0,
+  "repeat": 1,
+  "sha256": "5cb627a65777cee88df5da77f028a0ebfbe617915bc54eea57f71bcbaf90dc40",
+  "client": "v22.23.5\n",
+  "peer": "peer:\n Version: v2.5.17\n Commit SHA: 432ca1e\n Go version: go1.27.5\n OS/Arch: linux/amd64\n Chaincode:\n  Base Docker Label: org.hyperledger.fabric\n  Docker Namespace: hyperledger\n\n",
+  "platform": "Linux-7.0.0-1018-aws-x86_64-with-glibc2.39"
+}

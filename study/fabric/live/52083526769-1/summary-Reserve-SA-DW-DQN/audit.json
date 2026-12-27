@@ -1,0 +1,264 @@
+{
+  "GITHUB_RUN_ID": "52083526769",
+  "GITHUB_RUN_ATTEMPT": "1",
+  "GITHUB_SHA": "082bfceff6a2472594ed23fe28dcbb61ec7f4566",
+  "RUNNER_OS": "Linux",
+  "RUNNER_ARCH": "X64",
+  "ImageVersion": "20261129.29.1",
+  "cores": 4,
+  "cpu": "Intel(R) Xeon(R) 6975P-C",
+  "logs": {
+    "1_Reserve_SA-DW-DQN_1.jsonl": {
+      "sha256": "c9f5e1e9574313275b170aeb5868e564da26352eeb908239713888576a5035b5",
+      "first": {
+        "i": 0,
+        "tx": "b0b8e6a57206c7c76b43a98df33e731613516a588c2a706827cf5f73e9039b85",
+        "block": "4",
+        "outcome": "VALID",
+        "at_ms": 0.06522700000002146,
+        "commit_ms": 125.15421799999999,
+        "latency_ms": 125.08899099999996
+      },
+      "last": {
+        "i": 51924,
+        "tx": "bd5648108b54417d2d01c0836561e3d3e7e5b85c04cf7cc574f52c9c3c386fa0",
+        "block": "2600",
+        "outcome": "VALID",
+        "at_ms": 299962.60720499995,
+        "commit_ms": 301949.49412,
+        "latency_ms": 1986.8869150000392
+      }
+    },
+    "1_Reserve_SA-DW-DQN_2.jsonl": {
+      "sha256": "bddcf008db28225ee39d0741dd298d614be1c6974e44a3e08bee6016e4aad39e",
+      "first": {
+        "i": 19,
+        "tx": "cda3388f5efc70521e026bdcb79d765e19c4628899acf1517330733002ee56bd",
+        "block": "2601",
+        "outcome": "VALID",
+        "at_ms": 115.81511799999998,
+        "commit_ms": 131.24228900000003,
+        "latency_ms": 15.427171000000044
+      },
+      "last": {
+        "i": 49231,
+        "tx": "fed77f4bcaa82636e9a13ae4841d33b749b4b05e97d3ee5e53512d3184756e4d",
+        "block": "5062",
+        "outcome": "VALID",
+        "at_ms": 299978.572363,
+        "commit_ms": 301923.456019,
+        "latency_ms": 1944.8836559999618
+      }
+    },
+    "1_Reserve_SA-DW-DQN_3.jsonl": {
+      "sha256": "342f33b025951faee619a255149364e26b9572268dfa5e98b053202684dc5014",
+      "first": {
+        "i": 0,
+        "tx": "be11de9c37e17ca89a2dbadbd2cba920534e1e249911d1f1e33aad90b3afffc5",
+        "block": "5063",
+        "outcome": "VALID",
+        "at_ms": 0.049304000000006454,
+        "commit_ms": 134.773048,
+        "latency_ms": 134.72374399999998
+      },
+      "last": {
+        "i": 47881,
+        "tx": "ad1bdab603ee0fbf5c3de21436da4e9c20131a6d5e1288e31dc8c9f72300ae64",
+        "block": "7457",
+        "outcome": "VALID",
+        "at_ms": 299988.059984,
+        "commit_ms": 301992.06380199996,
+        "latency_ms": 2004.0038179999683
+      }
+    },
+    "1_Reserve_SA-DW-DQN_4.jsonl": {
+      "sha256": "484c29a96825e1a36c88ba20d7845b915ba0728cba644056e41b397e27bc4314",
+      "first": {
+        "i": 19,
+        "tx": "0a94ff26e49a114dbb1099e974e082455d58657e507ad5e1b2bda02308ee94f6",
+        "block": "7458",
+        "outcome": "VALID",
+        "at_ms": 122.402578,
+        "commit_ms": 134.04125799999997,
+        "latency_ms": 11.638679999999965
+      },
+      "last": {
+        "i": 46412,
+        "tx": "a9dc9010a50cf1e161da23d47648a511a0fd6911c9be99c8bb1cf221b8aba733",
+        "block": "9778",
+        "outcome": "VALID",
+        "at_ms": 299989.885031,
+        "commit_ms": 301925.594371,
+        "latency_ms": 1935.7093400000012
+      }
+    },
+    "1_Reserve_SA-DW-DQN_5.jsonl": {
+      "sha256": "83074c5f8b8308c24162f75a9d3ad92f86736173152a560414703328fd4fc8c4",
+      "first": {
+        "i": 19,
+        "tx": "8478aaa62f7f1512a3a8ac8b3d82cb17ee3e8f51156f8d33ef5da01fb8802dfe",
+        "block": "9779",
+        "outcome": "VALID",
+        "at_ms": 118.083706,
+        "commit_ms": 133.08049,
+        "latency_ms": 14.996783999999991
+      },
+      "last": {
+        "i": 48403,
+        "tx": "523e014a680750de3630b55054c520b53c24d097839ec9c10f426dc6f3c1cc2a",
+        "block": "12199",
+        "outcome": "VALID",
+        "at_ms": 299987.67040400003,
+        "commit_ms": 301979.194847,
+        "latency_ms": 1991.524442999973
+      }
+    },
+    "1_Reserve_SA-DW-DQN_6.jsonl": {
+      "sha256": "44d2342e14d71313300df95b092ec2a9f4cc11330a2d088c91b46a8b08e63f9c",
+      "first": {
+        "i": 19,
+        "tx": "90dffbc405c611674f83927f282695e955a213406d95149fd4f8c2aaf4a3c277",
+        "block": "12200",
+        "outcome": "VALID",
+        "at_ms": 111.80314000000001,
+        "commit_ms": 128.97710200000003,
+        "latency_ms": 17.173962000000017
+      },
+      "last": {
+        "i": 51207,
+        "tx": "771c0272bb04b30c6733853b52fd2d17a679ee43e5bd49b926f14f105258d615",
+        "block": "14760",
+        "outcome": "VALID",
+        "at_ms": 299980.34923,
+        "commit_ms": 301950.226593,
+        "latency_ms": 1969.8773630000069
+      }
+    },
+    "1_Reserve_SA-DW-DQN_7.jsonl": {
+      "sha256": "1cf06adcbfd361a64f14e36075417ca679880405c7b1709ec9ef4c2ea37c281c",
+      "first": {
+        "i": 19,
+        "tx": "d99093ad85d8e2f67fa4c9a731e828e2f9cfffbe38c9ac186588a7e134d915ac",
+        "block": "14761",
+        "outcome": "VALID",
+        "at_ms": 103.222676,
+        "commit_ms": 116.71146999999999,
+        "latency_ms": 13.488793999999984
+      },
+      "last": {
+        "i": 54957,
+        "tx": "dca2cc9044c138fe10c8ed3166203f4e7973a8e335fbd3f16d1652d147f1bba0",
+        "block": "17508",
+        "outcome": "VALID",
+        "at_ms": 299989.188847,
+        "commit_ms": 301910.900955,
+        "latency_ms": 1921.712108000007
+      }
+    },
+    "1_Reserve_SA-DW-DQN_8.jsonl": {
+      "sha256": "cd1965ff25cc3a4cb9d9dbe43e9283d052669dde929c10d5915a726518d7b3ba",
+      "first": {
+        "i": 19,
+        "tx": "02a0718cf88151ac523bf018be98ffaefbb38d0a2da9748969cd4883d0f145bd",
+        "block": "17509",
+        "outcome": "VALID",
+        "at_ms": 112.664544,
+        "commit_ms": 125.70832700000003,
+        "latency_ms": 13.043783000000019
+      },
+      "last": {
+        "i": 50585,
+        "tx": "45251d3adf775969afe36234a25be8d91f760d7daaa00ac1e8920050d84b746a",
+        "block": "20038",
+        "outcome": "VALID",
+        "at_ms": 299986.611594,
+        "commit_ms": 301968.347914,
+        "latency_ms": 1981.7363199999672
+      }
+    },
+    "1_Reserve_SA-DW-DQN_9.jsonl": {
+      "sha256": "60ebc9c6d2a5518720da72d0f1167cb8b7eac404e22b9ad56f16e522f2d6ddb8",
+      "first": {
+        "i": 14,
+        "tx": "e3418484d8260f164ad6c68a85c89a1f9d35dffe20141da0f764b3443904c2bf",
+        "block": "20039",
+        "outcome": "VALID",
+        "at_ms": 78.19020900000001,
+        "commit_ms": 121.77316199999999,
+        "latency_ms": 43.582952999999975
+      },
+      "last": {
+        "i": 53809,
+        "tx": "56776d6105975e303f3a4af0992543958ac306ceae5a581a2388ab5e3f1b79e7",
+        "block": "22729",
+        "outcome": "VALID",
+        "at_ms": 299939.929396,
+        "commit_ms": 300004.50933800003,
+        "latency_ms": 64.57994200004032
+      }
+    },
+    "1_Reserve_SA-DW-DQN_10.jsonl": {
+      "sha256": "abdf31d4510c9a7881fdcda125e0da35dcfd95990d052fae9ee33b4c7dac75dd",
+      "first": {
+        "i": 19,
+        "tx": "9620b34f47144c087f83e005000c8efac9cfb3320980da8b28847fba9c9f772a",
+        "block": "22730",
+        "outcome": "VALID",
+        "at_ms": 123.40597,
+        "commit_ms": 137.629059,
+        "latency_ms": 14.223089000000016
+      },
+      "last": {
+        "i": 46100,
+        "tx": "134cd90d8f10ee32990943c31d75a98d16e7d9bb72d43f19c6916e87716b6b8b",
+        "block": "25035",
+        "outcome": "VALID",
+        "at_ms": 299913.247684,
+        "commit_ms": 301925.797609,
+        "latency_ms": 2012.5499249999993
+      }
+    },
+    "1_Reserve_SA-DW-DQN_11.jsonl": {
+      "sha256": "a1c519d12bf5d3b05e120b3387eedf71361e3593ee7a5fdd5f724bc453f3c247",
+      "first": {
+        "i": 0,
+        "tx": "c03b50ba07c78ca57371b89ec9c203ffba8957d1fcf02fc2d9080ec829cbb1e8",
+        "block": "25036",
+        "outcome": "VALID",
+        "at_ms": 0.04667899999998326,
+        "commit_ms": 131.992594,
+        "latency_ms": 131.945915
+      },
+      "last": {
+        "i": 48301,
+        "tx": "0cb39e7bf735c6e452f0ed2bc3470ae0f7f111df0a16c8da0c50c6788f2f3be7",
+        "block": "27451",
+        "outcome": "VALID",
+        "at_ms": 299988.88707500004,
+        "commit_ms": 301993.742098,
+        "latency_ms": 2004.8550229999819
+      }
+    },
+    "1_Reserve_SA-DW-DQN_12.jsonl": {
+      "sha256": "c81c5343bd0ef721bcf2d3a914e160b8ec622fa645600f434793f643abbd6f0d",
+      "first": {
+        "i": 19,
+        "tx": "0a40df1c527e14b3629017a8519a796781e5e8d51eebd0751832d84e33b1e91d",
+        "block": "27452",
+        "outcome": "VALID",
+        "at_ms": 119.50244099999998,
+        "commit_ms": 132.911294,
+        "latency_ms": 13.408853000000022
+      },
+      "last": {
+        "i": 47462,
+        "tx": "4f6b03dbd65cdcff13183ef2d6ca5855af0bd590fab8c18c1db7596b75239dea",
+        "block": "29825",
+        "outcome": "VALID",
+        "at_ms": 299987.801272,
+        "commit_ms": 301985.231858,
+        "latency_ms": 1997.4305859999731
+      }
+    }
+  }
+}

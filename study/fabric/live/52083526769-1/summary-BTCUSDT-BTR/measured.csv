@@ -1,0 +1,2 @@
+evidence,dataset,method,latency_s,tps,J,planned,valid,invalid,unconfirmed,dropped,config_change_s,valid_per_active_drain_change_s
+FABRIC_GATEWAY,BTCUSDT,BTR,0.08759287976991943,67.6361111111111,0.12529383789281806,243545,243545,0,0,0,0.0,67.32344623055997

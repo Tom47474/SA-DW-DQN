@@ -1,0 +1,2 @@
+evidence,dataset,method,latency_s,tps,J,planned,valid,invalid,unconfirmed,dropped,config_change_s,valid_per_active_drain_change_s
+FABRIC_GATEWAY,Reserve,Fixed50,0.16868001683334546,165.58333333333334,0.32961832491666065,596323,596323,0,0,0,0.0,164.60116727069195

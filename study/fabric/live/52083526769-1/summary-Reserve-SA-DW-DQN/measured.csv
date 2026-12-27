@@ -1,0 +1,2 @@
+evidence,dataset,method,latency_s,tps,J,planned,valid,invalid,unconfirmed,dropped,config_change_s,valid_per_active_drain_change_s
+FABRIC_GATEWAY,Reserve,SA-DW-DQN,0.0697390372530228,165.61111111111111,0.3791582591512664,596323,596323,0,0,0,0.0,164.66148811918237

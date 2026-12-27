@@ -1,0 +1,264 @@
+{
+  "GITHUB_RUN_ID": "52083526769",
+  "GITHUB_RUN_ATTEMPT": "1",
+  "GITHUB_SHA": "082bfceff6a2472594ed23fe28dcbb61ec7f4566",
+  "RUNNER_OS": "Linux",
+  "RUNNER_ARCH": "X64",
+  "ImageVersion": "20261129.29.1",
+  "cores": 4,
+  "cpu": "AMD EPYC 7763 64-Core Processor",
+  "logs": {
+    "1_BTCUSDT_MPC_1.jsonl": {
+      "sha256": "60f0b55f9248118722c3d04b9669e6ecf6cc1fe5bcc59c78c50033628a27ff7b",
+      "first": {
+        "i": 9,
+        "tx": "d41f649846fefc4b2ddbd3245f731c347ab68a24b7a8638870817f8e2710fea1",
+        "block": "4",
+        "outcome": "VALID",
+        "at_ms": 95.81682799999999,
+        "commit_ms": 115.60152099999999,
+        "latency_ms": 19.784693000000004
+      },
+      "last": {
+        "i": 27818,
+        "tx": "1211d7d61a52afb05b6f1155f349323dde239084f6fa5080fb6439ce5424cf11",
+        "block": "2785",
+        "outcome": "VALID",
+        "at_ms": 299979.897826,
+        "commit_ms": 300004.663359,
+        "latency_ms": 24.76553299999796
+      }
+    },
+    "1_BTCUSDT_MPC_2.jsonl": {
+      "sha256": "bdf14c6ea6865b78aa0a589a56da82c4f24642ab719a926bcc87305fdbb5c570",
+      "first": {
+        "i": 1,
+        "tx": "30c077f2dbd54f9ba2a01fa27a09132c860d427f2378547a894610a8dcdb6cb0",
+        "block": "2786",
+        "outcome": "VALID",
+        "at_ms": 19.437780000000004,
+        "commit_ms": 189.202732,
+        "latency_ms": 169.764952
+      },
+      "last": {
+        "i": 15411,
+        "tx": "de6747bc24417386ef1da7b44a41ce0e9323541ebab849e06d7760568129f2e4",
+        "block": "4327",
+        "outcome": "VALID",
+        "at_ms": 299879.45013799996,
+        "commit_ms": 301873.29988199996,
+        "latency_ms": 1993.8497440000065
+      }
+    },
+    "1_BTCUSDT_MPC_3.jsonl": {
+      "sha256": "b3ddc629c1f6e770b7f002719ad15989514eaf83930b2447554c6603e178bfc3",
+      "first": {
+        "i": 0,
+        "tx": "c35f069c1f5de8a662b55e36b5b9847566905bdc2e7ca37d91db6900e9fc2f28",
+        "block": "4328",
+        "outcome": "VALID",
+        "at_ms": 0.06656399999999962,
+        "commit_ms": 228.155196,
+        "latency_ms": 228.088632
+      },
+      "last": {
+        "i": 12610,
+        "tx": "f1c7762f82942da2db68e31dcc1dea5ad841f56bea9f38808af609d35252fb0f",
+        "block": "5589",
+        "outcome": "VALID",
+        "at_ms": 299973.603452,
+        "commit_ms": 301986.21599500004,
+        "latency_ms": 2012.6125430000247
+      }
+    },
+    "1_BTCUSDT_MPC_4.jsonl": {
+      "sha256": "267db1172a72be3d3d05edbfe454640a7e926d5baf44127244504a813b0e5ce9",
+      "first": {
+        "i": 1,
+        "tx": "ed73f3f87917e9246abab8026ad8d5c94d1e193a14d287e1530b9b8c508fae9c",
+        "block": "5590",
+        "outcome": "VALID",
+        "at_ms": 15.602525000000014,
+        "commit_ms": 154.88638899999998,
+        "latency_ms": 139.28386399999997
+      },
+      "last": {
+        "i": 19163,
+        "tx": "d3d850f4bc886440050bf0682bf34df0cf66c900d13613b1a705fc9a827d707c",
+        "block": "7506",
+        "outcome": "VALID",
+        "at_ms": 299973.08277599997,
+        "commit_ms": 301939.968177,
+        "latency_ms": 1966.885401000036
+      }
+    },
+    "1_BTCUSDT_MPC_5.jsonl": {
+      "sha256": "47b158777e01cd3a59fdf1f6e74b485b7f907bfd325eb859f1bfa91f44db9119",
+      "first": {
+        "i": 9,
+        "tx": "63f63a4bf1da824cbf519e0bb8ad94ccc71a4b039253229af2c3b5c157d4cbae",
+        "block": "7507",
+        "outcome": "VALID",
+        "at_ms": 65.550635,
+        "commit_ms": 86.48094500000002,
+        "latency_ms": 20.93031000000002
+      },
+      "last": {
+        "i": 40813,
+        "tx": "1a01a263f9f8e325846cd2cb2f2b3ca951c2120d0a49fc5f3262affc79c7caca",
+        "block": "11588",
+        "outcome": "VALID",
+        "at_ms": 299951.229767,
+        "commit_ms": 300006.157005,
+        "latency_ms": 54.92723799997475
+      }
+    },
+    "1_BTCUSDT_MPC_6.jsonl": {
+      "sha256": "88ed6437f1cbefd187e51649c2e34e1cc3531ae3cbfc824b116420d83b589a46",
+      "first": {
+        "i": 9,
+        "tx": "49957a9ae46f916ba9cd5292d5f9a32e556ae4139c78cddd341c38194cb03f1e",
+        "block": "11589",
+        "outcome": "VALID",
+        "at_ms": 155.826847,
+        "commit_ms": 171.06016499999998,
+        "latency_ms": 15.233317999999997
+      },
+      "last": {
+        "i": 17281,
+        "tx": "ad5940ea8e4f4bbd99bc1f39dcad19f2456f3209416389ad107f9d224eef211d",
+        "block": "13317",
+        "outcome": "VALID",
+        "at_ms": 299966.034134,
+        "commit_ms": 301958.880025,
+        "latency_ms": 1992.8458910000045
+      }
+    },
+    "1_BTCUSDT_MPC_7.jsonl": {
+      "sha256": "88b48f3dd21cb8d5db2f17aa88c8332df0f370883441120363184aad52470f7f",
+      "first": {
+        "i": 9,
+        "tx": "b3c2ba0b85d5de651cf2e9df070d3906ca85f365b85e0840af83563e051af21e",
+        "block": "13318",
+        "outcome": "VALID",
+        "at_ms": 110.51682200000002,
+        "commit_ms": 126.08869999999999,
+        "latency_ms": 15.57187799999997
+      },
+      "last": {
+        "i": 24200,
+        "tx": "ad0cfb45a3743ed5f9c3238a8a1537ee8cba205933b06c3f3f2c81064adfb093",
+        "block": "15738",
+        "outcome": "VALID",
+        "at_ms": 299974.585018,
+        "commit_ms": 301985.369674,
+        "latency_ms": 2010.7846560000326
+      }
+    },
+    "1_BTCUSDT_MPC_8.jsonl": {
+      "sha256": "b6939e83a3ea82e8fefeb4b046fa1a90180ceb047ad77098c311b56274f39bca",
+      "first": {
+        "i": 9,
+        "tx": "586e471994419186a4d0720688092fc4ca513eadb1efe0f21add7c6e8782e832",
+        "block": "15739",
+        "outcome": "VALID",
+        "at_ms": 188.942959,
+        "commit_ms": 204.26420699999997,
+        "latency_ms": 15.321247999999969
+      },
+      "last": {
+        "i": 14280,
+        "tx": "5ecf52a937966db614c2dbb0deeb4ee9d1cdde0c738e25e8ec45e8a00276bfef",
+        "block": "17167",
+        "outcome": "VALID",
+        "at_ms": 299979.88544000004,
+        "commit_ms": 301990.61918900005,
+        "latency_ms": 2010.7337490000064
+      }
+    },
+    "1_BTCUSDT_MPC_9.jsonl": {
+      "sha256": "472de473d624b5cfceb94b78b2a1a5365828158a8d513c3410ad78c728463fdb",
+      "first": {
+        "i": 0,
+        "tx": "ef52240abc48ad2bfb30194bfee1284143e13f390da768cb4f94d26e9f6ec435",
+        "block": "17168",
+        "outcome": "VALID",
+        "at_ms": 0.06390899999999533,
+        "commit_ms": 159.563685,
+        "latency_ms": 159.499776
+      },
+      "last": {
+        "i": 18993,
+        "tx": "f71e08684096e910f8509a6bdbbac2b0ff0edd731e0aa810d524c1e5aa0ce18c",
+        "block": "19067",
+        "outcome": "VALID",
+        "at_ms": 299965.781143,
+        "commit_ms": 301930.157496,
+        "latency_ms": 1964.3763529999997
+      }
+    },
+    "1_BTCUSDT_MPC_10.jsonl": {
+      "sha256": "13ccf3d45ddf5689c2170d6320c3c7454647514911a63fab3574f7a1fbb5e068",
+      "first": {
+        "i": 1,
+        "tx": "004a8b440cb600082ba233c9d2813d6ee060ed06be8774e8d4586e7a0fb111d8",
+        "block": "19068",
+        "outcome": "VALID",
+        "at_ms": 14.325446,
+        "commit_ms": 149.78783599999997,
+        "latency_ms": 135.46238999999997
+      },
+      "last": {
+        "i": 20001,
+        "tx": "9308cd2aa33af48d997e2b69299393fa222c251ffc7e7978a417b6e3c925c612",
+        "block": "21068",
+        "outcome": "VALID",
+        "at_ms": 299970.307962,
+        "commit_ms": 301965.900895,
+        "latency_ms": 1995.5929330000072
+      }
+    },
+    "1_BTCUSDT_MPC_11.jsonl": {
+      "sha256": "d153a412fd5d551a8f03eafabb1a9f3b007745b1b0c4b700dd1f31e96201dca0",
+      "first": {
+        "i": 0,
+        "tx": "23b4840f736f7ac369c39bb10f79002ba45db114b40954b0b9738fb7e2d04299",
+        "block": "21069",
+        "outcome": "VALID",
+        "at_ms": 0.06637299999999868,
+        "commit_ms": 148.63479200000003,
+        "latency_ms": 148.56841900000003
+      },
+      "last": {
+        "i": 19862,
+        "tx": "6288577f7673dafb630e01edc88bb1e135bebcb9e621dfd5fbf8781b5aa2c6f1",
+        "block": "23055",
+        "outcome": "VALID",
+        "at_ms": 299911.91490800004,
+        "commit_ms": 301893.890046,
+        "latency_ms": 1981.9751379999798
+      }
+    },
+    "1_BTCUSDT_MPC_12.jsonl": {
+      "sha256": "ab0b3c7af556943de19b3fc03fa322b65050b77ae11e7fb44972f09bca8cfe56",
+      "first": {
+        "i": 9,
+        "tx": "671e374b09397488e046d9b5ee876004fb595d7664582a7ebe2fd5f3d5cbe1c8",
+        "block": "23056",
+        "outcome": "VALID",
+        "at_ms": 206.31750599999998,
+        "commit_ms": 220.85509100000002,
+        "latency_ms": 14.537585000000036
+      },
+      "last": {
+        "i": 13073,
+        "tx": "be1bd9e859d2446dfe14cec23b074bfb13dae1d014ea5ec5efec2f426bf9cbbb",
+        "block": "24363",
+        "outcome": "VALID",
+        "at_ms": 299840.918236,
+        "commit_ms": 299992.945559,
+        "latency_ms": 152.02732300001662
+      }
+    }
+  }
+}

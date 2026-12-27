@@ -1,0 +1,2 @@
+evidence,dataset,method,latency_s,tps,J,planned,valid,invalid,unconfirmed,dropped,config_change_s,valid_per_active_drain_change_s
+FABRIC_GATEWAY,BTCUSDT,ROBB,0.08830076284299053,67.6361111111111,0.1249398963562825,243545,243545,0,0,0,0.0,67.32334680275862

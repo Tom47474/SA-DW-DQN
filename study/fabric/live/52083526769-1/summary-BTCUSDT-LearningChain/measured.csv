@@ -1,0 +1,2 @@
+evidence,dataset,method,latency_s,tps,J,planned,valid,invalid,unconfirmed,dropped,config_change_s,valid_per_active_drain_change_s
+FABRIC_GATEWAY,BTCUSDT,LearningChain,0.08301842791249443,67.63888888888889,0.127588008265975,243545,243545,0,0,0,0.0,67.32415392386619
