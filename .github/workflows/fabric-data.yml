@@ -1,0 +1,39 @@
+name: Verify and preserve Fabric dataset 52083526769
+on:
+  push:
+    branches: [bench/archive-52083526769]
+permissions:
+  actions: read
+  contents: read
+jobs:
+  publish:
+    if: github.repository == 'Tom47474/SA-DW-DQN' && github.event.repository.private == false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    permissions:
+      actions: read
+      contents: write
+    env:
+      DATA: study/fabric/live/52083526769-1
+      TAG: data-fabric-52083526769
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: study/fabric
+      - name: Download and check 24 original archives and individual receipts
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python study/fabric/ci/receipts.py "$DATA/artifacts.csv" "$RUNNER_TEMP/raw"
+      - name: Recompute all windows and compare the published table
+        run: |
+          python study/fabric/aggregate.py "$DATA" --raw "$RUNNER_TEMP/raw"
+          git diff --exit-code -- "$DATA/table411.csv"
+      - name: Preserve original ZIP files in a non-latest data release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "$TAG" --target "$GITHUB_SHA" --latest=false \
+            --title 'Fabric 实验数据 · 表 4-11 · 52083526769' \
+            --notes-file study/fabric/RELEASE.md \
+            "$RUNNER_TEMP"/raw/*.zip "$DATA"/{artifacts.csv,table411.csv} study/fabric/{SOURCES.md,schedule.csv}

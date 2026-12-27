@@ -1,0 +1,9 @@
+Status: 200
+{
+	"name": "bench",
+	"url": "/participation/v1/channels/bench",
+	"consensusRelation": "consenter",
+	"status": "active",
+	"height": 35763
+}
+
