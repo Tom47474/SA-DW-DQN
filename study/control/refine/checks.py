@@ -25,6 +25,8 @@ def verify():
     for ds in SUITES:
         s = data(ds, tab)
         e, (i, n, b), H = s
+        # The static replay model has no previous-window backlog.
+        assert np.all(e.y[..., 1] <= e.rate[:, None, None])
         idx = i[:, None] + np.arange(H)
         loads = e.rate[idx].astype(float)
         u = loads.astype(int)
@@ -75,6 +77,8 @@ def verify():
             lo = tab[u, n[:, None], a].astype(float)
             hi = tab[np.minimum(200, u + 1), n[:, None], a].astype(float)
             y = lo + (loads - u)[None, :, :, None] * (hi - lo)
+            # Rebuild the bound independently of the evaluation grid.
+            y[..., 1] = np.minimum(y[..., 1], loads[None, :, :])
             l, p = y.mean((0, 1, 2))
             np.testing.assert_allclose(
                 [l, p, 0.5 * (p / 200 - l), (a == 0).mean(), (shift != 0).mean()],

@@ -43,13 +43,19 @@ def save(name, header, rows):
 
 
 def data(ds, tab):
-    return suite(
+    s = suite(
         path(ds)[None, -1752:]
         if ds in DATA
         else bench.workloads(FRESH if ds.startswith("Confirm") else 809173, 12, 288),
         tab,
         ds.endswith("9"),
     )
+    # Evaluation has no carry-over queue. Below the first held-out
+    # measurement, endpoint interpolation can exceed the offered load.
+    # Limit completions after interpolation, without changing policy inputs.
+    e = s[0]
+    np.minimum(e.y[..., 1], e.rate[:, None, None], out=e.y[..., 1])
+    return s
 
 
 def blind(s):
@@ -124,7 +130,7 @@ def paired(ds, values):
         ]
 
 
-def report():
+def report(*, rescore=False):
     summary = []
     seedrows = []
     pairs = []
@@ -134,7 +140,11 @@ def report():
     tab = surface(True)
     for ds in SUITES:
         s = data(ds, tab)
-        archive = replay(ds, blind(s))
+        if rescore:
+            with np.load(RESULT / f"{ds}.npz", allow_pickle=False) as z:
+                archive = {m: z[m] for m in z.files}
+        else:
+            archive = replay(ds, blind(s))
         vals = {}
         for m, tr in archive.items():
             stats = np.array([metrics(s, b.astype(int)) for b in tr])
@@ -209,4 +219,11 @@ def report():
 
 
 if __name__ == "__main__":
-    report()
+    import argparse
+
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument(
+        "--rescore", action="store_true",
+        help="Compute metrics from saved actions without rerunning policies.",
+    )
+    report(rescore=parser.parse_args().rescore)
