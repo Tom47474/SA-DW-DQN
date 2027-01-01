@@ -1,0 +1,3 @@
+const fs=require('fs'),pw=require('playwright'),sharp=require('sharp');
+(async()=>{let n='图4-2_SA-DW-DQN',b=await pw.chromium.launch({channel:'chrome',headless:true}),p=await b.newPage({viewport:{width:1680,height:1160},deviceScaleFactor:3});await p.setContent('<style>@page{size:1680px 1160px;margin:0}body{margin:0}svg{display:block}</style>'+fs.readFileSync(n+'.svg','utf8'));
+const img=await p.screenshot();await sharp(img).withMetadata({density:600}).png().toFile(n+'.png');await sharp(img).resize(1100).toFile('preview.png');await p.pdf({path:n+'.pdf',preferCSSPageSize:true,printBackground:true});await b.close()})()
