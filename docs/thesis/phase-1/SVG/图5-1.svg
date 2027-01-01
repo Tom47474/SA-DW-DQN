@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 727" width="1200" height="727"><rect width="1200" height="727" fill="white"/>
+<rect x="25" y="33" width="1150" height="168" rx="8" stroke="none" stroke-width="2" fill="#F2F6F9"/>
+<rect x="48" y="52" width="7" height="30" rx="2" stroke="none" stroke-width="2" fill="#23629A"/>
+<text x="68" y="76.86" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="29" fill="#23629A" font-weight="700" text-anchor="start" data-limit="0">数据处理</text>
+<g>
+<rect x="48" y="96" width="342" height="84" rx="8" stroke="#23629A" stroke-width="2" fill="#EAF3FD"/>
+<text x="219.0" y="129.52" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="28" fill="#23629A" font-weight="700" text-anchor="middle" data-limit="325">业务事件记录</text>
+<text x="219.0" y="165.16" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="24" fill="#183753" font-weight="400" text-anchor="middle" data-limit="327">去重、归窗与负载映射</text>
+</g>
+<g>
+<rect x="427" y="96" width="342" height="84" rx="8" stroke="#23629A" stroke-width="2" fill="#EAF3FD"/>
+<text x="598.0" y="129.52" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="28" fill="#23629A" font-weight="700" text-anchor="middle" data-limit="325">Fabric 测量记录</text>
+<text x="598.0" y="165.16" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="24" fill="#183753" font-weight="400" text-anchor="middle" data-limit="327">按节点、容量和速率索引</text>
+</g>
+<g>
+<rect x="806" y="96" width="342" height="84" rx="8" stroke="#23629A" stroke-width="2" fill="#EAF3FD"/>
+<text x="977.0" y="129.52" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="28" fill="#23629A" font-weight="700" text-anchor="middle" data-limit="325">测量点划分</text>
+<text x="977.0" y="165.16" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="24" fill="#183753" font-weight="400" text-anchor="middle" data-limit="327">建模点与留出点分离</text>
+</g>
+<polygon points="803,138 788.0,145.0 788.0,131.0" fill="#23629A"/>
+<polyline points="772,138 792.0,138.0" fill="none" stroke="#23629A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<rect x="25" y="258" width="1150" height="168" rx="8" stroke="none" stroke-width="2" fill="#F2F6F9"/>
+<rect x="48" y="277" width="7" height="30" rx="2" stroke="none" stroke-width="2" fill="#00796E"/>
+<text x="68" y="301.86" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="29" fill="#00796E" font-weight="700" text-anchor="start" data-limit="0">预测与决策</text>
+<g>
+<rect x="48" y="321" width="342" height="84" rx="8" stroke="#00796E" stroke-width="2" fill="#E2F5EF"/>
+<text x="219.0" y="354.52" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="28" fill="#00796E" font-weight="700" text-anchor="middle" data-limit="325">负载预测</text>
+<text x="219.0" y="390.16" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="24" fill="#183753" font-weight="400" text-anchor="middle" data-limit="327">CFAD 读取最近 24 窗</text>
+</g>
+<g>
+<rect x="427" y="321" width="342" height="84" rx="8" stroke="#00796E" stroke-width="2" fill="#E2F5EF"/>
+<text x="598.0" y="354.52" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="28" fill="#00796E" font-weight="700" text-anchor="middle" data-limit="325">性能估计与场景编码</text>
+<text x="598.0" y="390.16" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="24" fill="#183753" font-weight="400" text-anchor="middle" data-limit="327">候选网格与历史片段</text>
+</g>
+<polygon points="424,363 409.0,370.0 409.0,356.0" fill="#00796E"/>
+<polyline points="393,363 413.0,363.0" fill="none" stroke="#00796E" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<g>
+<rect x="806" y="321" width="342" height="84" rx="8" stroke="#00796E" stroke-width="2" fill="#E2F5EF"/>
+<text x="977.0" y="354.52" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="28" fill="#00796E" font-weight="700" text-anchor="middle" data-limit="325">容量决策</text>
+<text x="977.0" y="390.16" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="24" fill="#183753" font-weight="400" text-anchor="middle" data-limit="327">规划、修正与相邻选档</text>
+</g>
+<polygon points="803,363 788.0,370.0 788.0,356.0" fill="#00796E"/>
+<polyline points="772,363 792.0,363.0" fill="none" stroke="#00796E" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<rect x="25" y="483" width="1150" height="168" rx="8" stroke="none" stroke-width="2" fill="#F2F6F9"/>
+<rect x="48" y="502" width="7" height="30" rx="2" stroke="none" stroke-width="2" fill="#B4511F"/>
+<text x="68" y="526.86" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="29" fill="#B4511F" font-weight="700" text-anchor="start" data-limit="0">回放评价</text>
+<g>
+<rect x="48" y="546" width="342" height="84" rx="8" stroke="#B4511F" stroke-width="2" fill="#FFF0E4"/>
+<text x="219.0" y="579.52" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="28" fill="#B4511F" font-weight="700" text-anchor="middle" data-limit="325">回放实例</text>
+<text x="219.0" y="615.16" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="24" fill="#183753" font-weight="400" text-anchor="middle" data-limit="327">轨迹、种子与初始容量</text>
+</g>
+<g>
+<rect x="427" y="546" width="342" height="84" rx="8" stroke="#B4511F" stroke-width="2" fill="#FFF0E4"/>
+<text x="598.0" y="579.52" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="28" fill="#B4511F" font-weight="700" text-anchor="middle" data-limit="325">按实际负载计分</text>
+<text x="598.0" y="615.16" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="24" fill="#183753" font-weight="400" text-anchor="middle" data-limit="327">查询所选档位的留出曲线</text>
+</g>
+<polygon points="424,588 409.0,595.0 409.0,581.0" fill="#B4511F"/>
+<polyline points="393,588 413.0,588.0" fill="none" stroke="#B4511F" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<g>
+<rect x="806" y="546" width="342" height="84" rx="8" stroke="#B4511F" stroke-width="2" fill="#FFF0E4"/>
+<text x="977.0" y="579.52" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="28" fill="#B4511F" font-weight="700" text-anchor="middle" data-limit="325">结果导出</text>
+<text x="977.0" y="615.16" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="24" fill="#183753" font-weight="400" text-anchor="middle" data-limit="327">容量序列与逐轨迹指标</text>
+</g>
+<polygon points="803,588 788.0,595.0 788.0,581.0" fill="#B4511F"/>
+<polyline points="772,588 792.0,588.0" fill="none" stroke="#B4511F" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<polygon points="305,318 298.0,303.0 312.0,303.0" fill="#23629A"/>
+<polyline points="305,181 305.0,307.0" fill="none" stroke="#23629A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="322" y="237.82" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="23" fill="#23629A" font-weight="400" text-anchor="start" data-limit="0">历史窗口</text>
+<polygon points="598,318 591.0,303.0 605.0,303.0" fill="#23629A"/>
+<polyline points="977,181 977,228 598,228 598.0,307.0" fill="none" stroke="#23629A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="785" y="212.82" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="23" fill="#23629A" font-weight="400" text-anchor="middle" data-limit="0">建模曲线</text>
+<polygon points="730,543 723.0,528.0 737.0,528.0" fill="#B4511F"/>
+<polyline points="1149,138 1186,138 1186,459 730,459 730.0,532.0" fill="none" stroke="#B4511F" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="10 9"/>
+<text x="931" y="448.82" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="23" fill="#B4511F" font-weight="400" text-anchor="middle" data-limit="0">留出曲线</text>
+<polygon points="506,543 499.0,528.0 513.0,528.0" fill="#00796E"/>
+<polyline points="976,407 976,428 506,428 506.0,532.0" fill="none" stroke="#00796E" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="644" y="451.82" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="23" fill="#00796E" font-weight="400" text-anchor="middle" data-limit="0">所选档位</text>
+<text x="600" y="701.16" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="24" fill="#486175" font-weight="400" text-anchor="middle" data-limit="1140">实线表示常规数据传递，虚线表示仅供评价模块使用的留出数据。</text>
+</svg>

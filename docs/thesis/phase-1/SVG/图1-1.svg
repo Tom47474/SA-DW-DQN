@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 654" width="1200" height="654"><rect width="1200" height="654" fill="white"/>
+<polyline points="300,34 350,34" fill="none" stroke="#23629A" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="364" y="42.16" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="24" fill="#183753" font-weight="400" text-anchor="start" data-limit="0">上升负载</text>
+<polyline points="540,34 590,34" fill="none" stroke="#B4511F" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="10 9"/>
+<text x="604" y="42.16" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="24" fill="#183753" font-weight="400" text-anchor="start" data-limit="0">回落负载</text>
+<polyline points="780,34 830,34" fill="none" stroke="#486175" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="10 9"/>
+<text x="844" y="42.16" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="24" fill="#183753" font-weight="400" text-anchor="start" data-limit="0">当前窗口</text>
+<polygon points="1143,315 1128.0,322.0 1128.0,308.0" fill="#486175"/>
+<polyline points="158,315 1132.0,315.0" fill="none" stroke="#486175" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<polygon points="158,82 165.0,97.0 151.0,97.0" fill="#486175"/>
+<polyline points="158,315 158.0,93.0" fill="none" stroke="#486175" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<polyline points="160,140.25 1133,140.25" fill="none" stroke="#DDE7EE" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<polyline points="160,198.5 1133,198.5" fill="none" stroke="#DDE7EE" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<polyline points="160,256.75 1133,256.75" fill="none" stroke="#DDE7EE" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<polygon points="1143,572 1128.0,579.0 1128.0,565.0" fill="#486175"/>
+<polyline points="158,572 1132.0,572.0" fill="none" stroke="#486175" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<polygon points="158,376 165.0,391.0 151.0,391.0" fill="#486175"/>
+<polyline points="158,572 158.0,387.0" fill="none" stroke="#486175" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<polyline points="160,425.0 1133,425.0" fill="none" stroke="#DDE7EE" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<polyline points="160,474.0 1133,474.0" fill="none" stroke="#DDE7EE" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<polyline points="160,523.0 1133,523.0" fill="none" stroke="#DDE7EE" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="80" y="185.84" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="26" fill="#183753" font-weight="400" text-anchor="middle" data-limit="0">到达率</text>
+<text x="80" y="218.48" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="22" fill="#183753" font-weight="400" text-anchor="middle" data-limit="0">（TPS）</text>
+<text x="80" y="463.84" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="26" fill="#183753" font-weight="400" text-anchor="middle" data-limit="0">容量</text>
+<text x="80" y="497.48" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="22" fill="#183753" font-weight="400" text-anchor="middle" data-limit="0">（笔）</text>
+<polyline points="621,76 621,575" fill="none" stroke="#486175" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="10 9"/>
+<polyline points="195,281 348,264 475,236 621,197 777,137 935,119 1090,117" fill="none" stroke="#23629A" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<polyline points="195,475 777,475 777,435 935,435 935,399 1090,399" fill="none" stroke="#23629A" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<polyline points="195,113 348,130 475,158 621,197 777,257 935,275 1090,277" fill="none" stroke="#B4511F" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="10 9"/>
+<polyline points="195,475 777,475 777,515 935,515 935,551 1090,551" fill="none" stroke="#B4511F" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="10 9"/>
+<circle cx="621" cy="197" r="9" fill="#FFFFFF" stroke="#183753" stroke-width="3"/>
+<text x="636" y="110.5" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="25" fill="#183753" font-weight="700" text-anchor="start" data-limit="0">观测值相同</text>
+<text x="195" y="610.16" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="24" fill="#183753" font-weight="400" text-anchor="middle" data-limit="0">t − 3</text>
+<text x="348" y="610.16" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="24" fill="#183753" font-weight="400" text-anchor="middle" data-limit="0">t − 2</text>
+<text x="475" y="610.16" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="24" fill="#183753" font-weight="400" text-anchor="middle" data-limit="0">t − 1</text>
+<text x="621" y="610.16" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="24" fill="#183753" font-weight="400" text-anchor="middle" data-limit="0">t</text>
+<text x="777" y="610.16" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="24" fill="#183753" font-weight="400" text-anchor="middle" data-limit="0">t + 1</text>
+<text x="935" y="610.16" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="24" fill="#183753" font-weight="400" text-anchor="middle" data-limit="0">t + 2</text>
+<text x="1090" y="610.16" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="24" fill="#183753" font-weight="400" text-anchor="middle" data-limit="0">t + 3</text>
+<text x="700" y="414.82" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="23" fill="#00796E" font-weight="700" text-anchor="middle" data-limit="0">下一窗生效</text>
+<polygon points="768,436 753.0,443.0 753.0,429.0" fill="#00796E"/>
+<polyline points="629,436 757.0,436.0" fill="none" stroke="#00796E" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="600" y="646.16" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="24" fill="#486175" font-weight="400" text-anchor="middle" data-limit="1140">示意情形：当前容量相同，每个窗口最多调整一档。</text>
+</svg>

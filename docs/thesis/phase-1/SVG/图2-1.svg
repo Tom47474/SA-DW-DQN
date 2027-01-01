@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 642" width="1200" height="642"><rect width="1200" height="642" fill="white"/>
+<rect x="35" y="23" width="7" height="30" rx="2" stroke="none" stroke-width="2" fill="#183753"/>
+<text x="55" y="47.86" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="29" fill="#183753" font-weight="700" text-anchor="start" data-limit="0">请求集中到达与队列消退</text>
+<polyline points="536,38 586,38" fill="none" stroke="#23629A" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="600" y="46.16" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="24" fill="#183753" font-weight="400" text-anchor="start" data-limit="0">新到请求</text>
+<polyline points="745,38 795,38" fill="none" stroke="#B4511F" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="809" y="46.16" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="24" fill="#183753" font-weight="400" text-anchor="start" data-limit="0">窗末积压</text>
+<polyline points="955,38 1005,38" fill="none" stroke="#486175" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="10 9"/>
+<text x="1019" y="46.16" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="24" fill="#183753" font-weight="400" text-anchor="start" data-limit="0">处理上限</text>
+<polygon points="1155,360 1140.0,367.0 1140.0,353.0" fill="#486175"/>
+<polyline points="100,360 1144.0,360.0" fill="none" stroke="#486175" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<polygon points="100,82 107.0,97.0 93.0,97.0" fill="#486175"/>
+<polyline points="100,360 100.0,93.0" fill="none" stroke="#486175" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<polyline points="102,151.5 1145,151.5" fill="none" stroke="#DDE7EE" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<polyline points="102,221.0 1145,221.0" fill="none" stroke="#DDE7EE" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<polyline points="102,290.5 1145,290.5" fill="none" stroke="#DDE7EE" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<rect x="132" y="294" width="39" height="66" rx="1" stroke="none" stroke-width="2" fill="#23629A"/>
+<text x="151" y="283.82" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="23" fill="#23629A" font-weight="700" text-anchor="middle" data-limit="0">2</text>
+<text x="196" y="349.82" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="23" fill="#B4511F" font-weight="700" text-anchor="middle" data-limit="0">0</text>
+<text x="174" y="396.82" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="23" fill="#183753" font-weight="400" text-anchor="middle" data-limit="0">窗1</text>
+<rect x="260" y="261" width="39" height="99" rx="1" stroke="none" stroke-width="2" fill="#23629A"/>
+<text x="279" y="250.82" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="23" fill="#23629A" font-weight="700" text-anchor="middle" data-limit="0">3</text>
+<text x="324" y="349.82" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="23" fill="#B4511F" font-weight="700" text-anchor="middle" data-limit="0">0</text>
+<text x="302" y="396.82" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="23" fill="#183753" font-weight="400" text-anchor="middle" data-limit="0">窗2</text>
+<rect x="388" y="129" width="39" height="231" rx="1" stroke="none" stroke-width="2" fill="#23629A"/>
+<text x="407" y="118.82" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="23" fill="#23629A" font-weight="700" text-anchor="middle" data-limit="0">7</text>
+<rect x="433" y="261" width="39" height="99" rx="1" stroke="none" stroke-width="2" fill="#B4511F"/>
+<text x="452" y="250.82" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="23" fill="#B4511F" font-weight="700" text-anchor="middle" data-limit="0">3</text>
+<text x="430" y="396.82" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="23" fill="#183753" font-weight="400" text-anchor="middle" data-limit="0">窗3</text>
+<rect x="516" y="162" width="39" height="198" rx="1" stroke="none" stroke-width="2" fill="#23629A"/>
+<text x="535" y="151.82" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="23" fill="#23629A" font-weight="700" text-anchor="middle" data-limit="0">6</text>
+<rect x="561" y="195" width="39" height="165" rx="1" stroke="none" stroke-width="2" fill="#B4511F"/>
+<text x="580" y="184.82" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="23" fill="#B4511F" font-weight="700" text-anchor="middle" data-limit="0">5</text>
+<text x="558" y="396.82" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="23" fill="#183753" font-weight="400" text-anchor="middle" data-limit="0">窗4</text>
+<rect x="644" y="261" width="39" height="99" rx="1" stroke="none" stroke-width="2" fill="#23629A"/>
+<text x="663" y="250.82" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="23" fill="#23629A" font-weight="700" text-anchor="middle" data-limit="0">3</text>
+<rect x="689" y="228" width="39" height="132" rx="1" stroke="none" stroke-width="2" fill="#B4511F"/>
+<text x="708" y="217.82" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="23" fill="#B4511F" font-weight="700" text-anchor="middle" data-limit="0">4</text>
+<text x="686" y="396.82" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="23" fill="#183753" font-weight="400" text-anchor="middle" data-limit="0">窗5</text>
+<rect x="772" y="294" width="39" height="66" rx="1" stroke="none" stroke-width="2" fill="#23629A"/>
+<text x="791" y="283.82" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="23" fill="#23629A" font-weight="700" text-anchor="middle" data-limit="0">2</text>
+<rect x="817" y="294" width="39" height="66" rx="1" stroke="none" stroke-width="2" fill="#B4511F"/>
+<text x="836" y="283.82" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="23" fill="#B4511F" font-weight="700" text-anchor="middle" data-limit="0">2</text>
+<text x="814" y="396.82" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="23" fill="#183753" font-weight="400" text-anchor="middle" data-limit="0">窗6</text>
+<rect x="900" y="327" width="39" height="33" rx="1" stroke="none" stroke-width="2" fill="#23629A"/>
+<text x="919" y="316.82" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="23" fill="#23629A" font-weight="700" text-anchor="middle" data-limit="0">1</text>
+<text x="964" y="349.82" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="23" fill="#B4511F" font-weight="700" text-anchor="middle" data-limit="0">0</text>
+<text x="942" y="396.82" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="23" fill="#183753" font-weight="400" text-anchor="middle" data-limit="0">窗7</text>
+<rect x="1028" y="261" width="39" height="99" rx="1" stroke="none" stroke-width="2" fill="#23629A"/>
+<text x="1047" y="250.82" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="23" fill="#23629A" font-weight="700" text-anchor="middle" data-limit="0">3</text>
+<text x="1092" y="349.82" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="23" fill="#B4511F" font-weight="700" text-anchor="middle" data-limit="0">0</text>
+<text x="1070" y="396.82" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="23" fill="#183753" font-weight="400" text-anchor="middle" data-limit="0">窗8</text>
+<polyline points="103,228 1143,228" fill="none" stroke="#486175" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="10 9"/>
+<text x="61" y="236.84" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="26" fill="#486175" font-weight="400" text-anchor="middle" data-limit="0">4</text>
+<rect x="35" y="437" width="7" height="30" rx="2" stroke="none" stroke-width="2" fill="#183753"/>
+<text x="55" y="461.86" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="29" fill="#183753" font-weight="700" text-anchor="start" data-limit="0">单笔交易的确认延迟</text>
+<rect x="97" y="494" width="403" height="62" rx="0" stroke="#B4511F" stroke-width="2" fill="#FFF0E4"/>
+<text x="298.5" y="533.84" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="26" fill="#B4511F" font-weight="700" text-anchor="middle" data-limit="0">排队等待</text>
+<rect x="500" y="494" width="289" height="62" rx="0" stroke="#23629A" stroke-width="2" fill="#EAF3FD"/>
+<text x="644.5" y="533.84" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="26" fill="#23629A" font-weight="700" text-anchor="middle" data-limit="0">排序与打包</text>
+<rect x="789" y="494" width="310" height="62" rx="0" stroke="#00796E" stroke-width="2" fill="#E2F5EF"/>
+<text x="944.0" y="533.84" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="26" fill="#00796E" font-weight="700" text-anchor="middle" data-limit="0">验证与提交</text>
+<text x="97" y="588.82" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="23" fill="#183753" font-weight="400" text-anchor="middle" data-limit="0">发起请求</text>
+<text x="500" y="588.82" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="23" fill="#183753" font-weight="400" text-anchor="middle" data-limit="0">开始处理</text>
+<text x="789" y="588.82" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="23" fill="#183753" font-weight="400" text-anchor="middle" data-limit="0">区块生成</text>
+<text x="1099" y="588.82" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="23" fill="#183753" font-weight="400" text-anchor="middle" data-limit="0">收到回执</text>
+<text x="600" y="627.16" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="24" fill="#486175" font-weight="400" text-anchor="middle" data-limit="1140">示例：每窗最多处理 4 笔，初始队列为空。下方各阶段时长不按比例绘制。</text>
+</svg>

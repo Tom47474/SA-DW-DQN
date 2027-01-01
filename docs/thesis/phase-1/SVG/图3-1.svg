@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 565" width="1200" height="565"><rect width="1200" height="565" fill="white"/>
+<rect x="34" y="23" width="7" height="30" rx="2" stroke="none" stroke-width="2" fill="#183753"/>
+<text x="54" y="47.86" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="29" fill="#183753" font-weight="700" text-anchor="start" data-limit="0">负载突升时的单步预测示意</text>
+<polyline points="640,38 690,38" fill="none" stroke="#23629A" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="704" y="46.16" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="24" fill="#183753" font-weight="400" text-anchor="start" data-limit="0">实际到达率</text>
+<polyline points="892,38 942,38" fill="none" stroke="#B4511F" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="10 9"/>
+<text x="956" y="46.16" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="24" fill="#183753" font-weight="400" text-anchor="start" data-limit="0">持续性预测</text>
+<polygon points="1144,336 1129.0,343.0 1129.0,329.0" fill="#486175"/>
+<polyline points="107,336 1133.0,336.0" fill="none" stroke="#486175" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<polygon points="107,95 114.0,110.0 100.0,110.0" fill="#486175"/>
+<polyline points="107,336 107.0,106.0" fill="none" stroke="#486175" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<polyline points="109,155.25 1134,155.25" fill="none" stroke="#DDE7EE" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<polyline points="109,215.5 1134,215.5" fill="none" stroke="#DDE7EE" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<polyline points="109,275.75 1134,275.75" fill="none" stroke="#DDE7EE" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="144" cy="291" r="6" fill="#FFFFFF" stroke="#23629A" stroke-width="3"/>
+<circle cx="262" cy="285" r="6" fill="#FFFFFF" stroke="#23629A" stroke-width="3"/>
+<circle cx="380" cy="272" r="6" fill="#FFFFFF" stroke="#23629A" stroke-width="3"/>
+<circle cx="498" cy="129" r="6" fill="#FFFFFF" stroke="#23629A" stroke-width="3"/>
+<circle cx="616" cy="112" r="6" fill="#FFFFFF" stroke="#23629A" stroke-width="3"/>
+<circle cx="734" cy="138" r="6" fill="#FFFFFF" stroke="#23629A" stroke-width="3"/>
+<circle cx="852" cy="148" r="6" fill="#FFFFFF" stroke="#23629A" stroke-width="3"/>
+<circle cx="970" cy="140" r="6" fill="#FFFFFF" stroke="#23629A" stroke-width="3"/>
+<polyline points="144,291 262,285 380,272 498,129 616,112 734,138 852,148 970,140" fill="none" stroke="#23629A" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="262" cy="291" r="6" fill="#FFFFFF" stroke="#B4511F" stroke-width="3"/>
+<circle cx="380" cy="285" r="6" fill="#FFFFFF" stroke="#B4511F" stroke-width="3"/>
+<circle cx="498" cy="272" r="6" fill="#FFFFFF" stroke="#B4511F" stroke-width="3"/>
+<circle cx="616" cy="129" r="6" fill="#FFFFFF" stroke="#B4511F" stroke-width="3"/>
+<circle cx="734" cy="112" r="6" fill="#FFFFFF" stroke="#B4511F" stroke-width="3"/>
+<circle cx="852" cy="138" r="6" fill="#FFFFFF" stroke="#B4511F" stroke-width="3"/>
+<circle cx="970" cy="148" r="6" fill="#FFFFFF" stroke="#B4511F" stroke-width="3"/>
+<circle cx="1088" cy="140" r="6" fill="#FFFFFF" stroke="#B4511F" stroke-width="3"/>
+<polyline points="262,291 380,285 498,272 616,129 734,112 852,138 970,148 1088,140" fill="none" stroke="#B4511F" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="10 9"/>
+<polyline points="498,136 498,264" fill="none" stroke="#486175" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="10 9"/>
+<text x="414" y="187.5" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="25" fill="#B4511F" font-weight="700" text-anchor="end" data-limit="0">低估到达率</text>
+<text x="498" y="374.16" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="24" fill="#183753" font-weight="400" text-anchor="middle" data-limit="0">突升窗口</text>
+<text x="1090" y="374.16" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="24" fill="#183753" font-weight="400" text-anchor="middle" data-limit="0">时间</text>
+<g>
+<rect x="32.0" y="414" width="342.6666666666667" height="105" rx="8" stroke="#23629A" stroke-width="2" fill="#EAF3FD"/>
+<text x="203.33333333333334" y="458.02" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="28" fill="#23629A" font-weight="700" text-anchor="middle" data-limit="325.6666666666667">到达率预测偏差</text>
+<text x="203.33333333333334" y="493.66" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="24" fill="#183753" font-weight="400" text-anchor="middle" data-limit="327.6666666666667">实际负载与预测负载不同</text>
+</g>
+<g>
+<rect x="428.6666666666667" y="414" width="342.6666666666667" height="105" rx="8" stroke="#B4511F" stroke-width="2" fill="#FFF0E4"/>
+<text x="600.0" y="458.02" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="28" fill="#B4511F" font-weight="700" text-anchor="middle" data-limit="325.6666666666667">性能估计偏差</text>
+<text x="600.0" y="493.66" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="24" fill="#183753" font-weight="400" text-anchor="middle" data-limit="327.6666666666667">叠加回归模型自身误差</text>
+</g>
+<polygon points="425.6666666666667,466.5 410.6666666666667,473.5 410.6666666666667,459.5" fill="#486175"/>
+<polyline points="377.6666666666667,466.5 414.6666666666667,466.5" fill="none" stroke="#486175" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<g>
+<rect x="825.3333333333334" y="414" width="342.6666666666667" height="105" rx="8" stroke="#00796E" stroke-width="2" fill="#E2F5EF"/>
+<text x="996.6666666666667" y="458.02" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="28" fill="#00796E" font-weight="700" text-anchor="middle" data-limit="325.6666666666667">候选档位排序变化</text>
+<text x="996.6666666666667" y="493.66" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="24" fill="#183753" font-weight="400" text-anchor="middle" data-limit="327.6666666666667">可能低估打包需求</text>
+</g>
+<polygon points="822.3333333333334,466.5 807.3333333333334,473.5 807.3333333333334,459.5" fill="#486175"/>
+<polyline points="774.3333333333334,466.5 811.3333333333334,466.5" fill="none" stroke="#486175" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+</svg>

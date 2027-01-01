@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 647" width="1200" height="647"><rect width="1200" height="647" fill="white"/>
+<rect x="34" y="20" width="7" height="30" rx="2" stroke="none" stroke-width="2" fill="#183753"/>
+<text x="54" y="44.86" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="29" fill="#183753" font-weight="700" text-anchor="start" data-limit="0">相邻档位的可达路径</text>
+<rect x="690" y="20" width="7" height="30" rx="2" stroke="none" stroke-width="2" fill="#00796E"/>
+<text x="710" y="44.86" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="29" fill="#00796E" font-weight="700" text-anchor="start" data-limit="0">由远及近的价值回推</text>
+<text x="110" y="110.5" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="25" fill="#183753" font-weight="400" text-anchor="middle" data-limit="0">当前窗</text>
+<text x="340" y="110.5" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="25" fill="#183753" font-weight="400" text-anchor="middle" data-limit="0">下一窗</text>
+<text x="561" y="110.5" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="25" fill="#183753" font-weight="400" text-anchor="middle" data-limit="0">再下一窗</text>
+<polygon points="291,219 283.02467520942,233.50497137138714 274.7602147768855,222.20458669832973" fill="#23629A"/>
+<polyline points="157,317 282.121126328312,225.49350462556285" fill="none" stroke="#23629A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<polygon points="512,145 502.75547474068674,158.73094143640267 495.53819654276026,146.73465470201128" fill="#ADC0CB"/>
+<polyline points="389,219 502.57434613726394,150.6707185840851" fill="none" stroke="#ADC0CB" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<polygon points="512,231 496.39118074111775,236.51042297319793 497.75058024111377,222.57657809823928" fill="#00796E"/>
+<polyline points="389,219 501.05197902681823,229.9319003928603" fill="none" stroke="#00796E" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<polygon points="512,317 495.9063798595052,313.127611748099 504.63038097873033,302.1781001392756" fill="#ADC0CB"/>
+<polyline points="389,219 503.39681230735306,310.1454276920374" fill="none" stroke="#ADC0CB" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<polygon points="291,317 276.0,324.0 276.0,310.0" fill="#23629A"/>
+<polyline points="157,317 280.0,317.0" fill="none" stroke="#23629A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<polygon points="512,231 503.7179332041661,245.33203996608108 495.6957220841467,233.85841243396038" fill="#ADC0CB"/>
+<polyline points="389,317 502.98500693904805,237.3031658800152" fill="none" stroke="#ADC0CB" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<polygon points="512,317 497.0,324.0 497.0,310.0" fill="#00796E"/>
+<polyline points="389,317 501.0,317.0" fill="none" stroke="#00796E" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<polygon points="512,403 495.6957220841467,400.1415875660396 503.7179332041661,388.667960033919" fill="#ADC0CB"/>
+<polyline points="389,317 502.98500693904805,396.6968341199848" fill="none" stroke="#ADC0CB" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<polygon points="291,415 274.7602147768855,411.7954133016703 283.02467520942,400.49502862861283" fill="#23629A"/>
+<polyline points="157,317 282.121126328312,408.5064953744372" fill="none" stroke="#23629A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<polygon points="512,317 504.63038097873033,331.8218998607244 495.9063798595052,320.872388251901" fill="#ADC0CB"/>
+<polyline points="389,415 503.39681230735306,323.8545723079626" fill="none" stroke="#ADC0CB" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<polygon points="512,403 497.75058024111377,411.42342190176066 496.39118074111775,397.48957702680207" fill="#00796E"/>
+<polyline points="389,415 501.05197902681823,404.0680996071397" fill="none" stroke="#00796E" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<polygon points="512,489 495.53819654276026,487.2653452979887 502.75547474068674,475.26905856359735" fill="#ADC0CB"/>
+<polyline points="389,415 502.57434613726394,483.32928141591486" fill="none" stroke="#ADC0CB" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<g>
+<rect x="65" y="288" width="90" height="58" rx="8" stroke="#183753" stroke-width="2" fill="#183753"/>
+<text x="110.0" y="326.52" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="28" fill="#FFFFFF" font-weight="700" text-anchor="middle" data-limit="73">50</text>
+</g>
+<g>
+<rect x="295" y="190" width="90" height="58" rx="8" stroke="#23629A" stroke-width="2" fill="#EAF3FD"/>
+<text x="340.0" y="228.52" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="28" fill="#23629A" font-weight="700" text-anchor="middle" data-limit="73">40</text>
+</g>
+<g>
+<rect x="295" y="288" width="90" height="58" rx="8" stroke="#23629A" stroke-width="2" fill="#EAF3FD"/>
+<text x="340.0" y="326.52" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="28" fill="#23629A" font-weight="700" text-anchor="middle" data-limit="73">50</text>
+</g>
+<g>
+<rect x="295" y="386" width="90" height="58" rx="8" stroke="#23629A" stroke-width="2" fill="#EAF3FD"/>
+<text x="340.0" y="424.52" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="28" fill="#23629A" font-weight="700" text-anchor="middle" data-limit="73">60</text>
+</g>
+<g>
+<rect x="516" y="116" width="90" height="58" rx="8" stroke="#00796E" stroke-width="2" fill="#E2F5EF"/>
+<text x="561.0" y="154.52" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="28" fill="#00796E" font-weight="700" text-anchor="middle" data-limit="73">30</text>
+</g>
+<g>
+<rect x="516" y="202" width="90" height="58" rx="8" stroke="#00796E" stroke-width="2" fill="#E2F5EF"/>
+<text x="561.0" y="240.52" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="28" fill="#00796E" font-weight="700" text-anchor="middle" data-limit="73">40</text>
+</g>
+<g>
+<rect x="516" y="288" width="90" height="58" rx="8" stroke="#00796E" stroke-width="2" fill="#E2F5EF"/>
+<text x="561.0" y="326.52" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="28" fill="#00796E" font-weight="700" text-anchor="middle" data-limit="73">50</text>
+</g>
+<g>
+<rect x="516" y="374" width="90" height="58" rx="8" stroke="#00796E" stroke-width="2" fill="#E2F5EF"/>
+<text x="561.0" y="412.52" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="28" fill="#00796E" font-weight="700" text-anchor="middle" data-limit="73">60</text>
+</g>
+<g>
+<rect x="516" y="460" width="90" height="58" rx="8" stroke="#00796E" stroke-width="2" fill="#E2F5EF"/>
+<text x="561.0" y="498.52" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="28" fill="#00796E" font-weight="700" text-anchor="middle" data-limit="73">70</text>
+</g>
+<g>
+<rect x="680" y="86" width="482" height="89" rx="8" stroke="#00796E" stroke-width="2" fill="#E2F5EF"/>
+<text x="921.0" y="122.02" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="28" fill="#00796E" font-weight="700" text-anchor="middle" data-limit="465">末端效用</text>
+<text x="921.0" y="157.66" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="24" fill="#183753" font-weight="400" text-anchor="middle" data-limit="467">从规划期第 18 步开始</text>
+</g>
+<g>
+<rect x="680" y="212" width="482" height="89" rx="8" stroke="#00796E" stroke-width="2" fill="#E2F5EF"/>
+<text x="921.0" y="248.02" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="28" fill="#00796E" font-weight="700" text-anchor="middle" data-limit="465">后继价值</text>
+<text x="921.0" y="283.66" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="24" fill="#183753" font-weight="400" text-anchor="middle" data-limit="467">对每档取可达后继的最大值</text>
+</g>
+<polygon points="921,209 914.0,194.0 928.0,194.0" fill="#486175"/>
+<polyline points="921,178 921.0,198.0" fill="none" stroke="#486175" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<g>
+<rect x="680" y="338" width="482" height="89" rx="8" stroke="#00796E" stroke-width="2" fill="#E2F5EF"/>
+<text x="921.0" y="374.02" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="28" fill="#00796E" font-weight="700" text-anchor="middle" data-limit="465">更新当前价值</text>
+<text x="921.0" y="409.66" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="24" fill="#183753" font-weight="400" text-anchor="middle" data-limit="467">中心化、折扣并加即时效用</text>
+</g>
+<polygon points="921,335 914.0,320.0 928.0,320.0" fill="#486175"/>
+<polyline points="921,304 921.0,324.0" fill="none" stroke="#486175" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<g>
+<rect x="680" y="464" width="482" height="89" rx="8" stroke="#B4511F" stroke-width="2" fill="#FFF0E4"/>
+<text x="921.0" y="500.02" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="28" fill="#B4511F" font-weight="700" text-anchor="middle" data-limit="465">选择动作</text>
+<text x="921.0" y="535.66" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="24" fill="#183753" font-weight="400" text-anchor="middle" data-limit="467">叠加修正量后比较可达档位</text>
+</g>
+<polygon points="921,461 914.0,446.0 928.0,446.0" fill="#486175"/>
+<polyline points="921,430 921.0,450.0" fill="none" stroke="#486175" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<polyline points="645,80 645,556" fill="none" stroke="#ADC0CB" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="600" y="610.16" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="24" fill="#486175" font-weight="400" text-anchor="middle" data-limit="1140">节点数字为容量（笔）。每次最多调整 10 笔，容量范围为 10～200 笔。此处展示常规选档。</text>
+</svg>

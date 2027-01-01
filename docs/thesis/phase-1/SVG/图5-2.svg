@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 845" width="1200" height="845"><rect width="1200" height="845" fill="white"/>
+<g>
+<rect x="39" y="18" width="220" height="62" rx="8" stroke="#183753" stroke-width="2" fill="#183753"/>
+<text x="149.0" y="58.52" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="28" fill="#FFFFFF" font-weight="700" text-anchor="middle" data-limit="203">回放调度</text>
+</g>
+<polyline points="149,80 149,802" fill="none" stroke="#ADC0CB" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="10 9"/>
+<g>
+<rect x="339" y="18" width="220" height="62" rx="8" stroke="#183753" stroke-width="2" fill="#183753"/>
+<text x="449.0" y="58.52" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="28" fill="#FFFFFF" font-weight="700" text-anchor="middle" data-limit="203">预测模块</text>
+</g>
+<polyline points="449,80 449,802" fill="none" stroke="#ADC0CB" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="10 9"/>
+<g>
+<rect x="641" y="18" width="220" height="62" rx="8" stroke="#183753" stroke-width="2" fill="#183753"/>
+<text x="751.0" y="58.52" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="28" fill="#FFFFFF" font-weight="700" text-anchor="middle" data-limit="203">容量决策</text>
+</g>
+<polyline points="751,80 751,802" fill="none" stroke="#ADC0CB" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="10 9"/>
+<g>
+<rect x="941" y="18" width="220" height="62" rx="8" stroke="#183753" stroke-width="2" fill="#183753"/>
+<text x="1051.0" y="58.52" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="28" fill="#FFFFFF" font-weight="700" text-anchor="middle" data-limit="203">评价模块</text>
+</g>
+<polyline points="1051,80 1051,802" fill="none" stroke="#ADC0CB" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="10 9"/>
+<polygon points="449,165 434.0,172.0 434.0,158.0" fill="#23629A"/>
+<polyline points="149,165 438.0,165.0" fill="none" stroke="#23629A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="149" cy="165" r="4" fill="#23629A" stroke="#23629A" stroke-width="3"/>
+<text x="299.0" y="152.16" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="24" fill="#23629A" font-weight="700" text-anchor="middle" data-limit="294">历史负载与配置</text>
+<polygon points="751,299 736.0,306.0 736.0,292.0" fill="#23629A"/>
+<polyline points="449,299 740.0,299.0" fill="none" stroke="#23629A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="449" cy="299" r="4" fill="#23629A" stroke="#23629A" stroke-width="3"/>
+<text x="600.0" y="286.16" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="24" fill="#23629A" font-weight="700" text-anchor="middle" data-limit="296">预测与候选性能</text>
+<polygon points="149,440 164.0,433.0 164.0,447.0" fill="#00796E"/>
+<polyline points="751,440 160.0,440.0" fill="none" stroke="#00796E" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="751" cy="440" r="4" fill="#00796E" stroke="#00796E" stroke-width="3"/>
+<text x="450.0" y="427.16" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="24" fill="#00796E" font-weight="700" text-anchor="middle" data-limit="596">返回下一窗的容量档位</text>
+<polygon points="1051,610 1036.0,617.0 1036.0,603.0" fill="#B4511F"/>
+<polyline points="149,610 1040.0,610.0" fill="none" stroke="#B4511F" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="149" cy="610" r="4" fill="#B4511F" stroke="#B4511F" stroke-width="3"/>
+<text x="600.0" y="597.16" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="24" fill="#B4511F" font-weight="700" text-anchor="middle" data-limit="896">传入下一窗实际负载与已选档位</text>
+<polygon points="149,742 164.0,735.0 164.0,749.0" fill="#B4511F"/>
+<polyline points="1051,742 160.0,742.0" fill="none" stroke="#B4511F" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="1051" cy="742" r="4" fill="#B4511F" stroke="#B4511F" stroke-width="3"/>
+<text x="600.0" y="729.16" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="24" fill="#B4511F" font-weight="700" text-anchor="middle" data-limit="896">记录延迟、吞吐量和综合评分</text>
+<g>
+<rect x="317" y="192" width="264" height="56" rx="8" stroke="#23629A" stroke-width="2" fill="#EAF3FD"/>
+<text x="449.0" y="228.16" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="24" fill="#23629A" font-weight="700" text-anchor="middle" data-limit="247">单步预测与估计</text>
+</g>
+<g>
+<rect x="619" y="328" width="264" height="56" rx="8" stroke="#00796E" stroke-width="2" fill="#E2F5EF"/>
+<text x="751.0" y="364.16" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="24" fill="#00796E" font-weight="700" text-anchor="middle" data-limit="247">规划并选择动作</text>
+</g>
+<g>
+<rect x="17" y="524" width="264" height="56" rx="8" stroke="#B4511F" stroke-width="2" fill="#FFF0E4"/>
+<text x="149.0" y="560.16" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="24" fill="#B4511F" font-weight="700" text-anchor="middle" data-limit="247">读取下一窗实值</text>
+</g>
+<g>
+<rect x="919" y="640" width="264" height="56" rx="8" stroke="#B4511F" stroke-width="2" fill="#FFF0E4"/>
+<text x="1051.0" y="676.16" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="24" fill="#B4511F" font-weight="700" text-anchor="middle" data-limit="247">查询留出曲线</text>
+</g>
+<polyline points="25,490 1175,490" fill="none" stroke="#B4511F" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="10 9"/>
+<rect x="420" y="464" width="360" height="51" rx="8" stroke="none" stroke-width="2" fill="#FFFFFF"/>
+<text x="600" y="497.84" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="26" fill="#B4511F" font-weight="700" text-anchor="middle" data-limit="0">选档完成后进入评价阶段</text>
+<text x="178" y="118.16" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="24" fill="#23629A" font-weight="700" text-anchor="start" data-limit="0">第 t 窗末</text>
+<text x="177" y="802.16" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="24" fill="#00796E" font-weight="700" text-anchor="start" data-limit="0">更新历史和当前档位，进入下一轮</text>
+</svg>

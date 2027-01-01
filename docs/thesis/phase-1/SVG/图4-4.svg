@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 665" width="1200" height="665"><rect width="1200" height="665" fill="white"/>
+<rect x="35" y="25" width="7" height="30" rx="2" stroke="none" stroke-width="2" fill="#23629A"/>
+<text x="55" y="49.86" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="29" fill="#23629A" font-weight="700" text-anchor="start" data-limit="0">多尺度场景特征</text>
+<rect x="685" y="25" width="7" height="30" rx="2" stroke="none" stroke-width="2" fill="#00796E"/>
+<text x="705" y="49.86" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="29" fill="#00796E" font-weight="700" text-anchor="start" data-limit="0">候选区块性能</text>
+<g>
+<rect x="35" y="89" width="520" height="83" rx="8" stroke="#23629A" stroke-width="2" fill="#EAF3FD"/>
+<text x="295.0" y="122.02" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="28" fill="#23629A" font-weight="700" text-anchor="middle" data-limit="503">基础特征　3 维</text>
+<text x="295.0" y="157.66" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="24" fill="#183753" font-weight="400" text-anchor="middle" data-limit="505">当前到达率、单步预测增量、节点索引</text>
+</g>
+<g>
+<rect x="35" y="195" width="520" height="93" rx="8" stroke="#23629A" stroke-width="2" fill="#EAF3FD"/>
+<text x="295.0" y="233.02" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="28" fill="#23629A" font-weight="700" text-anchor="middle" data-limit="503">3、6、12 窗统计　12 维</text>
+<text x="295.0" y="268.66" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="24" fill="#183753" font-weight="400" text-anchor="middle" data-limit="505">各取均值、标准差、首尾差与斜率</text>
+</g>
+<polyline points="558,130 592,130 592,311 295,311" fill="none" stroke="#23629A" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="295" cy="311" r="4" fill="#23629A" stroke="#23629A" stroke-width="3"/>
+<polygon points="295,340 288.0,325.0 302.0,325.0" fill="#23629A"/>
+<polyline points="295,290 295.0,329.0" fill="none" stroke="#23629A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<g>
+<rect x="35" y="343" width="520" height="84" rx="8" stroke="#23629A" stroke-width="2" fill="#23629A"/>
+<text x="295.0" y="376.52" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="28" fill="#FFFFFF" font-weight="700" text-anchor="middle" data-limit="503">场景编码器　15 → 32 → 16</text>
+<text x="295.0" y="412.16" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="24" fill="#FFFFFF" font-weight="400" text-anchor="middle" data-limit="505">依次采用 SiLU 与 tanh 激活</text>
+</g>
+<text x="918" y="112.5" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="25" fill="#00796E" font-weight="700" text-anchor="middle" data-limit="0">归一化确认延迟</text>
+<rect x="695" y="131" width="18" height="34" rx="1" stroke="#00796E" stroke-width="1" fill="#00796E"/>
+<rect x="718" y="131" width="18" height="34" rx="1" stroke="#00796E" stroke-width="1" fill="#E2F5EF"/>
+<rect x="741" y="131" width="18" height="34" rx="1" stroke="#00796E" stroke-width="1" fill="#00796E"/>
+<rect x="764" y="131" width="18" height="34" rx="1" stroke="#00796E" stroke-width="1" fill="#E2F5EF"/>
+<rect x="787" y="131" width="18" height="34" rx="1" stroke="#00796E" stroke-width="1" fill="#00796E"/>
+<rect x="810" y="131" width="18" height="34" rx="1" stroke="#00796E" stroke-width="1" fill="#E2F5EF"/>
+<rect x="833" y="131" width="18" height="34" rx="1" stroke="#00796E" stroke-width="1" fill="#00796E"/>
+<rect x="856" y="131" width="18" height="34" rx="1" stroke="#00796E" stroke-width="1" fill="#E2F5EF"/>
+<rect x="879" y="131" width="18" height="34" rx="1" stroke="#00796E" stroke-width="1" fill="#00796E"/>
+<rect x="902" y="131" width="18" height="34" rx="1" stroke="#00796E" stroke-width="1" fill="#E2F5EF"/>
+<rect x="925" y="131" width="18" height="34" rx="1" stroke="#00796E" stroke-width="1" fill="#00796E"/>
+<rect x="948" y="131" width="18" height="34" rx="1" stroke="#00796E" stroke-width="1" fill="#E2F5EF"/>
+<rect x="971" y="131" width="18" height="34" rx="1" stroke="#00796E" stroke-width="1" fill="#00796E"/>
+<rect x="994" y="131" width="18" height="34" rx="1" stroke="#00796E" stroke-width="1" fill="#E2F5EF"/>
+<rect x="1017" y="131" width="18" height="34" rx="1" stroke="#00796E" stroke-width="1" fill="#00796E"/>
+<rect x="1040" y="131" width="18" height="34" rx="1" stroke="#00796E" stroke-width="1" fill="#E2F5EF"/>
+<rect x="1063" y="131" width="18" height="34" rx="1" stroke="#00796E" stroke-width="1" fill="#00796E"/>
+<rect x="1086" y="131" width="18" height="34" rx="1" stroke="#00796E" stroke-width="1" fill="#E2F5EF"/>
+<rect x="1109" y="131" width="18" height="34" rx="1" stroke="#00796E" stroke-width="1" fill="#00796E"/>
+<rect x="1132" y="131" width="18" height="34" rx="1" stroke="#00796E" stroke-width="1" fill="#E2F5EF"/>
+<text x="918" y="222.5" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="25" fill="#00796E" font-weight="700" text-anchor="middle" data-limit="0">归一化吞吐量</text>
+<rect x="695" y="241" width="18" height="34" rx="1" stroke="#00796E" stroke-width="1" fill="#00796E"/>
+<rect x="718" y="241" width="18" height="34" rx="1" stroke="#00796E" stroke-width="1" fill="#E2F5EF"/>
+<rect x="741" y="241" width="18" height="34" rx="1" stroke="#00796E" stroke-width="1" fill="#00796E"/>
+<rect x="764" y="241" width="18" height="34" rx="1" stroke="#00796E" stroke-width="1" fill="#E2F5EF"/>
+<rect x="787" y="241" width="18" height="34" rx="1" stroke="#00796E" stroke-width="1" fill="#00796E"/>
+<rect x="810" y="241" width="18" height="34" rx="1" stroke="#00796E" stroke-width="1" fill="#E2F5EF"/>
+<rect x="833" y="241" width="18" height="34" rx="1" stroke="#00796E" stroke-width="1" fill="#00796E"/>
+<rect x="856" y="241" width="18" height="34" rx="1" stroke="#00796E" stroke-width="1" fill="#E2F5EF"/>
+<rect x="879" y="241" width="18" height="34" rx="1" stroke="#00796E" stroke-width="1" fill="#00796E"/>
+<rect x="902" y="241" width="18" height="34" rx="1" stroke="#00796E" stroke-width="1" fill="#E2F5EF"/>
+<rect x="925" y="241" width="18" height="34" rx="1" stroke="#00796E" stroke-width="1" fill="#00796E"/>
+<rect x="948" y="241" width="18" height="34" rx="1" stroke="#00796E" stroke-width="1" fill="#E2F5EF"/>
+<rect x="971" y="241" width="18" height="34" rx="1" stroke="#00796E" stroke-width="1" fill="#00796E"/>
+<rect x="994" y="241" width="18" height="34" rx="1" stroke="#00796E" stroke-width="1" fill="#E2F5EF"/>
+<rect x="1017" y="241" width="18" height="34" rx="1" stroke="#00796E" stroke-width="1" fill="#00796E"/>
+<rect x="1040" y="241" width="18" height="34" rx="1" stroke="#00796E" stroke-width="1" fill="#E2F5EF"/>
+<rect x="1063" y="241" width="18" height="34" rx="1" stroke="#00796E" stroke-width="1" fill="#00796E"/>
+<rect x="1086" y="241" width="18" height="34" rx="1" stroke="#00796E" stroke-width="1" fill="#E2F5EF"/>
+<rect x="1109" y="241" width="18" height="34" rx="1" stroke="#00796E" stroke-width="1" fill="#00796E"/>
+<rect x="1132" y="241" width="18" height="34" rx="1" stroke="#00796E" stroke-width="1" fill="#E2F5EF"/>
+<text x="919" y="307.16" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="24" fill="#183753" font-weight="400" text-anchor="middle" data-limit="0">20 个容量档位，按容量升序排列</text>
+<polygon points="919,340 912.0,325.0 926.0,325.0" fill="#00796E"/>
+<polyline points="919,317 919.0,329.0" fill="none" stroke="#00796E" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<g>
+<rect x="670" y="343" width="495" height="84" rx="8" stroke="#00796E" stroke-width="2" fill="#00796E"/>
+<text x="917.5" y="376.52" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="28" fill="#FFFFFF" font-weight="700" text-anchor="middle" data-limit="478">候选性能向量　20 × 2 = 40 维</text>
+<text x="917.5" y="412.16" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="24" fill="#FFFFFF" font-weight="400" text-anchor="middle" data-limit="480">同一预测负载与节点配置</text>
+</g>
+<polygon points="600,508 593.0,493.0 607.0,493.0" fill="#486175"/>
+<polyline points="295,429 295,467 600,467 600.0,497.0" fill="none" stroke="#486175" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<polygon points="600,508 593.0,493.0 607.0,493.0" fill="#486175"/>
+<polyline points="919,429 919,467 600,467 600.0,497.0" fill="none" stroke="#486175" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<g>
+<rect x="284" y="511" width="632" height="83" rx="8" stroke="#183753" stroke-width="2" fill="#183753"/>
+<text x="600.0" y="544.02" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="28" fill="#FFFFFF" font-weight="700" text-anchor="middle" data-limit="615">特征拼接　16 + 40 = 56 维</text>
+<text x="600.0" y="579.66" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="24" fill="#FFFFFF" font-weight="400" text-anchor="middle" data-limit="617">送入价值修正网络</text>
+</g>
+<text x="600" y="641.16" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="24" fill="#486175" font-weight="400" text-anchor="middle" data-limit="1140">当前容量单独用于筛选可达后继，不占用网络输入维数。</text>
+</svg>

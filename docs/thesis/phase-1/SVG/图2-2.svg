@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 745" width="1200" height="745"><rect width="1200" height="745" fill="white"/>
+<g>
+<rect x="45" y="18" width="220" height="62" rx="8" stroke="#183753" stroke-width="2" fill="#183753"/>
+<text x="155.0" y="58.52" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="28" fill="#FFFFFF" font-weight="700" text-anchor="middle" data-limit="203">客户端</text>
+</g>
+<polyline points="155,80 155,668" fill="none" stroke="#ADC0CB" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="10 9"/>
+<g>
+<rect x="340" y="18" width="220" height="62" rx="8" stroke="#183753" stroke-width="2" fill="#183753"/>
+<text x="450.0" y="58.52" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="28" fill="#FFFFFF" font-weight="700" text-anchor="middle" data-limit="203">背书节点</text>
+</g>
+<polyline points="450,80 450,668" fill="none" stroke="#ADC0CB" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="10 9"/>
+<g>
+<rect x="640" y="18" width="220" height="62" rx="8" stroke="#183753" stroke-width="2" fill="#183753"/>
+<text x="750.0" y="58.52" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="28" fill="#FFFFFF" font-weight="700" text-anchor="middle" data-limit="203">排序服务</text>
+</g>
+<polyline points="750,80 750,668" fill="none" stroke="#ADC0CB" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="10 9"/>
+<g>
+<rect x="935" y="18" width="220" height="62" rx="8" stroke="#183753" stroke-width="2" fill="#183753"/>
+<text x="1045.0" y="58.52" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="28" fill="#FFFFFF" font-weight="700" text-anchor="middle" data-limit="203">提交节点</text>
+</g>
+<polyline points="1045,80 1045,668" fill="none" stroke="#ADC0CB" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="10 9"/>
+<polygon points="450,148 435.0,155.0 435.0,141.0" fill="#23629A"/>
+<polyline points="155,148 439.0,148.0" fill="none" stroke="#23629A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="155" cy="148" r="4" fill="#23629A" stroke="#23629A" stroke-width="3"/>
+<text x="302.5" y="135.16" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="24" fill="#23629A" font-weight="700" text-anchor="middle" data-limit="289">发送交易提案</text>
+<polygon points="155,286 170.0,279.0 170.0,293.0" fill="#23629A"/>
+<polyline points="450,286 166.0,286.0" fill="none" stroke="#23629A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="450" cy="286" r="4" fill="#23629A" stroke="#23629A" stroke-width="3"/>
+<text x="302.5" y="273.16" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="24" fill="#23629A" font-weight="700" text-anchor="middle" data-limit="289">签名与读写集</text>
+<polygon points="750,365 735.0,372.0 735.0,358.0" fill="#183753"/>
+<polyline points="155,365 739.0,365.0" fill="none" stroke="#183753" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="155" cy="365" r="4" fill="#183753" stroke="#183753" stroke-width="3"/>
+<text x="452.5" y="352.16" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="24" fill="#183753" font-weight="700" text-anchor="middle" data-limit="589">提交已背书交易</text>
+<polygon points="1045,498 1030.0,505.0 1030.0,491.0" fill="#00796E"/>
+<polyline points="750,498 1034.0,498.0" fill="none" stroke="#00796E" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="750" cy="498" r="4" fill="#00796E" stroke="#00796E" stroke-width="3"/>
+<text x="897.5" y="485.16" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="24" fill="#00796E" font-weight="700" text-anchor="middle" data-limit="289">分发区块</text>
+<polygon points="155,634 170.0,627.0 170.0,641.0" fill="#00796E"/>
+<polyline points="1045,634 166.0,634.0" fill="none" stroke="#00796E" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="1045" cy="634" r="4" fill="#00796E" stroke="#00796E" stroke-width="3"/>
+<text x="600.0" y="621.16" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="24" fill="#00796E" font-weight="700" text-anchor="middle" data-limit="884">返回有效提交回执</text>
+<g>
+<rect x="320" y="177" width="260" height="60" rx="8" stroke="#486175" stroke-width="2" fill="#F2F6F9"/>
+<text x="450.0" y="215.16" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="24" fill="#486175" font-weight="700" text-anchor="middle" data-limit="243">模拟执行链码</text>
+</g>
+<g>
+<rect x="620" y="395" width="260" height="60" rx="8" stroke="#486175" stroke-width="2" fill="#F2F6F9"/>
+<text x="750.0" y="433.16" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="24" fill="#486175" font-weight="700" text-anchor="middle" data-limit="243">排序与切块</text>
+</g>
+<g>
+<rect x="915" y="523" width="260" height="60" rx="8" stroke="#486175" stroke-width="2" fill="#F2F6F9"/>
+<text x="1045.0" y="561.16" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="24" fill="#486175" font-weight="700" text-anchor="middle" data-limit="243">验证并写入账本</text>
+</g>
+<polyline points="119,148 74,148 74,634 119,634" fill="none" stroke="#B4511F" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<rect x="32" y="326" width="84" height="128" rx="8" stroke="none" stroke-width="2" fill="#FFFFFF"/>
+<text x="74" y="358.16" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="24" fill="#B4511F" font-weight="700" text-anchor="middle" data-limit="0">确认</text>
+<text x="74" y="395.16" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="24" fill="#B4511F" font-weight="700" text-anchor="middle" data-limit="0">延迟</text>
+<text x="74" y="432.16" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="24" fill="#B4511F" font-weight="700" text-anchor="middle" data-limit="0">Δt</text>
+<text x="508" y="155.82" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="23" fill="#23629A" font-weight="400" text-anchor="start" data-limit="0">发起请求，开始计时</text>
+<text x="185" y="672.82" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="23" fill="#00796E" font-weight="400" text-anchor="start" data-limit="0">有效提交计数</text>
+<text x="600" y="724.16" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="24" fill="#486175" font-weight="400" text-anchor="middle" data-limit="1140">背书与提交表示节点角色，同一对等节点可同时承担这两项工作。</text>
+</svg>

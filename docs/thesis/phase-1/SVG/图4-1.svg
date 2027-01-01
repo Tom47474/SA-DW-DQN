@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 599" width="1200" height="599"><rect width="1200" height="599" fill="white"/>
+<rect x="30" y="24" width="7" height="30" rx="2" stroke="none" stroke-width="2" fill="#23629A"/>
+<text x="50" y="48.86" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="29" fill="#23629A" font-weight="700" text-anchor="start" data-limit="0">持续上升</text>
+<polygon points="558,339 543.0,346.0 543.0,332.0" fill="#486175"/>
+<polyline points="103,339 547.0,339.0" fill="none" stroke="#486175" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<polygon points="103,104 110.0,119.0 96.0,119.0" fill="#486175"/>
+<polyline points="103,339 103.0,115.0" fill="none" stroke="#486175" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<polyline points="105,162.75 548,162.75" fill="none" stroke="#DDE7EE" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<polyline points="105,221.5 548,221.5" fill="none" stroke="#DDE7EE" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<polyline points="105,280.25 548,280.25" fill="none" stroke="#DDE7EE" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="71" y="322.28000000000003" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="22" fill="#183753" font-weight="400" text-anchor="middle" data-limit="0">60</text>
+<polyline points="105,314.8 517,314.8" fill="none" stroke="#ADC0CB" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="10 9"/>
+<text x="71" y="227.48" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="22" fill="#183753" font-weight="400" text-anchor="middle" data-limit="0">120</text>
+<polyline points="105,220.0 517,220.0" fill="none" stroke="#ADC0CB" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="10 9"/>
+<text x="71" y="132.67999999999998" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="22" fill="#183753" font-weight="400" text-anchor="middle" data-limit="0">180</text>
+<polyline points="105,125.19999999999999 517,125.19999999999999" fill="none" stroke="#ADC0CB" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="10 9"/>
+<text x="133" y="87.14" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="21" fill="#183753" font-weight="400" text-anchor="middle" data-limit="0">TPS</text>
+<circle cx="135" cy="314.8" r="7" fill="#FFFFFF" stroke="#23629A" stroke-width="3"/>
+<text x="135" y="376.16" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="24" fill="#183753" font-weight="400" text-anchor="middle" data-limit="0">t − 3</text>
+<circle cx="257" cy="289.52" r="7" fill="#FFFFFF" stroke="#23629A" stroke-width="3"/>
+<text x="257" y="376.16" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="24" fill="#183753" font-weight="400" text-anchor="middle" data-limit="0">t − 2</text>
+<circle cx="379" cy="259.5" r="7" fill="#FFFFFF" stroke="#23629A" stroke-width="3"/>
+<text x="379" y="376.16" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="24" fill="#183753" font-weight="400" text-anchor="middle" data-limit="0">t − 1</text>
+<circle cx="501" cy="220.0" r="7" fill="#FFFFFF" stroke="#23629A" stroke-width="3"/>
+<text x="501" y="376.16" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="24" fill="#183753" font-weight="400" text-anchor="middle" data-limit="0">t</text>
+<polyline points="135,314.8 257,289.52 379,259.5 501,220.0" fill="none" stroke="#23629A" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="501" cy="220.0" r="10" fill="#FFFFFF" stroke="#B4511F" stroke-width="3"/>
+<text x="501" y="189.5" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="25" fill="#B4511F" font-weight="700" text-anchor="middle" data-limit="0">120</text>
+<polygon points="315,430 308.0,415.0 322.0,415.0" fill="#23629A"/>
+<polyline points="315,392 315.0,419.0" fill="none" stroke="#23629A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<g>
+<rect x="92" y="433" width="449" height="94" rx="8" stroke="#23629A" stroke-width="2" fill="#EAF3FD"/>
+<text x="316.5" y="471.52" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="28" fill="#23629A" font-weight="700" text-anchor="middle" data-limit="432">提前增加容量</text>
+<text x="316.5" y="507.16" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="24" fill="#183753" font-weight="400" text-anchor="middle" data-limit="434">减轻后续积压风险</text>
+</g>
+<rect x="625" y="24" width="7" height="30" rx="2" stroke="none" stroke-width="2" fill="#00796E"/>
+<text x="645" y="48.86" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="29" fill="#00796E" font-weight="700" text-anchor="start" data-limit="0">高位回落</text>
+<polygon points="1153,339 1138.0,346.0 1138.0,332.0" fill="#486175"/>
+<polyline points="698,339 1142.0,339.0" fill="none" stroke="#486175" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<polygon points="698,104 705.0,119.0 691.0,119.0" fill="#486175"/>
+<polyline points="698,339 698.0,115.0" fill="none" stroke="#486175" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<polyline points="700,162.75 1143,162.75" fill="none" stroke="#DDE7EE" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<polyline points="700,221.5 1143,221.5" fill="none" stroke="#DDE7EE" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<polyline points="700,280.25 1143,280.25" fill="none" stroke="#DDE7EE" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="666" y="322.28000000000003" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="22" fill="#183753" font-weight="400" text-anchor="middle" data-limit="0">60</text>
+<polyline points="700,314.8 1112,314.8" fill="none" stroke="#ADC0CB" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="10 9"/>
+<text x="666" y="227.48" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="22" fill="#183753" font-weight="400" text-anchor="middle" data-limit="0">120</text>
+<polyline points="700,220.0 1112,220.0" fill="none" stroke="#ADC0CB" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="10 9"/>
+<text x="666" y="132.67999999999998" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="22" fill="#183753" font-weight="400" text-anchor="middle" data-limit="0">180</text>
+<polyline points="700,125.19999999999999 1112,125.19999999999999" fill="none" stroke="#ADC0CB" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="10 9"/>
+<text x="728" y="87.14" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="21" fill="#183753" font-weight="400" text-anchor="middle" data-limit="0">TPS</text>
+<circle cx="730" cy="125.19999999999999" r="7" fill="#FFFFFF" stroke="#00796E" stroke-width="3"/>
+<text x="730" y="376.16" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="24" fill="#183753" font-weight="400" text-anchor="middle" data-limit="0">t − 3</text>
+<circle cx="852" cy="148.89999999999998" r="7" fill="#FFFFFF" stroke="#00796E" stroke-width="3"/>
+<text x="852" y="376.16" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="24" fill="#183753" font-weight="400" text-anchor="middle" data-limit="0">t − 2</text>
+<circle cx="974" cy="186.82" r="7" fill="#FFFFFF" stroke="#00796E" stroke-width="3"/>
+<text x="974" y="376.16" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="24" fill="#183753" font-weight="400" text-anchor="middle" data-limit="0">t − 1</text>
+<circle cx="1096" cy="220.0" r="7" fill="#FFFFFF" stroke="#00796E" stroke-width="3"/>
+<text x="1096" y="376.16" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="24" fill="#183753" font-weight="400" text-anchor="middle" data-limit="0">t</text>
+<polyline points="730,125.19999999999999 852,148.89999999999998 974,186.82 1096,220.0" fill="none" stroke="#00796E" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="1096" cy="220.0" r="10" fill="#FFFFFF" stroke="#B4511F" stroke-width="3"/>
+<text x="1096" y="268.5" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="25" fill="#B4511F" font-weight="700" text-anchor="middle" data-limit="0">120</text>
+<polygon points="910,430 903.0,415.0 917.0,415.0" fill="#00796E"/>
+<polyline points="910,392 910.0,419.0" fill="none" stroke="#00796E" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<g>
+<rect x="687" y="433" width="449" height="94" rx="8" stroke="#00796E" stroke-width="2" fill="#E2F5EF"/>
+<text x="911.5" y="471.52" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="28" fill="#00796E" font-weight="700" text-anchor="middle" data-limit="432">适当降低容量</text>
+<text x="911.5" y="507.16" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="24" fill="#183753" font-weight="400" text-anchor="middle" data-limit="434">缩短低负载下的填块等待</text>
+</g>
+<polyline points="600,31 600,531" fill="none" stroke="#ADC0CB" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="10 9"/>
+<text x="600" y="573.16" font-family="Arial, Hiragino Sans GB, Microsoft YaHei, PingFang SC, SimHei, sans-serif" font-size="24" fill="#486175" font-weight="400" text-anchor="middle" data-limit="1140">两段历史在当前窗均达到 120 TPS。图中为调节方向示例，实际动作受可达档位和价值估计约束。</text>
+</svg>
